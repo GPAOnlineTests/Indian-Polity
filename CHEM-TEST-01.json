@@ -1,0 +1,96 @@
+{
+  "testId": "CHEM-TEST-01",
+  "subjectId": "chemistry",
+  "topic": "Chemical Equations",
+  "subtopic": "Balancing Reactions",
+  "testNo": "01",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": { "en": "Which of the following correctly balances the equation: $$H_2 + O_2 \\rightarrow H_2O$$?", "hi": "निम्नलिखित में से कौन समीकरण को सही ढंग से संतुलित करता है: $$H_2 + O_2 \\rightarrow H_2O$$?" },
+      "opts": ["$$2H_2 + O_2 \\rightarrow 2H_2O$$", "$$H_2 + O_2 \\rightarrow 2H_2O$$", "$$2H_2 + 2O_2 \\rightarrow 2H_2O$$", "$$H_2 + O \\rightarrow H_2O$$"],
+      "correct": 0,
+      "explanation": { "en": "To balance the oxygen atoms, you need 2 molecules of water. This requires 2 molecules of hydrogen gas, resulting in $$2H_2 + O_2 \\rightarrow 2H_2O$$.", "hi": "ऑक्सीजन परमाणुओं को संतुलित करने के लिए, आपको पानी के 2 अणुओं की आवश्यकता है। इसके लिए हाइड्रोजन गैस के 2 अणुओं की आवश्यकता होती है, जिसके परिणामस्वरूप $$2H_2 + O_2 \\rightarrow 2H_2O$$ होता है।" }
+    },
+    {
+      "q": { "en": "In the reaction $$CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O$$, which are the reactants?", "hi": "अभिक्रिया $$CH_4 + 2O_2 \\rightarrow CO_2 + 2H_2O$$ में, अभिकारक कौन से हैं?" },
+      "opts": ["$$CO_2$$ and $$H_2O$$", "$$CH_4$$ and $$O_2$$", "$$CH_4$$ only / केवल $$CH_4$$", "$$O_2$$ only / केवल $$O_2$$"],
+      "correct": 1,
+      "explanation": { "en": "Reactants are the substances that start a chemical reaction, which are on the left side of the arrow. The products are on the right.", "hi": "अभिकारक वे पदार्थ हैं जो रासायनिक अभिक्रिया शुरू करते हैं, जो तीर के बाईं ओर होते हैं। उत्पाद दाईं ओर होते हैं।" }
+    },
+    {
+      "q": { "en": "What is the law that requires chemical equations to be balanced?", "hi": "वह कौन सा नियम है जिसके अनुसार रासायनिक समीकरणों को संतुलित करना आवश्यक है?" },
+      "opts": [
+        "Law of Constant Proportions / स्थिर अनुपात का नियम", 
+        "Law of Conservation of Mass / द्रव्यमान संरक्षण का नियम", 
+        "Law of Multiple Proportions / गुणित अनुपात का नियम",
+        "Avogadro's Law / आवोगाद्रो का नियम"
+      ],
+      "correct": 1,
+      "explanation": { "en": "The Law of Conservation of Mass states that mass cannot be created or destroyed, so the number of atoms of each element must be the same on both sides of the equation.", "hi": "द्रव्यमान संरक्षण का नियम कहता है कि द्रव्यमान को न तो बनाया जा सकता है और न ही नष्ट किया जा सकता है, इसलिए प्रत्येक तत्व के परमाणुओं की संख्या समीकरण के दोनों पक्षों पर समान होनी चाहिए।" }
+    },
+    {
+      "q": { "en": "What does the symbol (aq) next to a chemical formula mean?", "hi": "रासायनिक सूत्र के आगे प्रतीक (aq) का क्या अर्थ है?" },
+      "opts": [
+        "Solid / ठोस", 
+        "Liquid / द्रव", 
+        "Aqueous (dissolved in water) / जलीय (पानी में घुला हुआ)", 
+        "Gas / गैस"
+      ],
+      "correct": 2,
+      "explanation": { "en": "The symbol (aq) stands for aqueous, which means the substance is dissolved in water.", "hi": "प्रतीक (aq) जलीय के लिए है, जिसका अर्थ है कि पदार्थ पानी में घुला हुआ है।" }
+    },
+    {
+      "q": { "en": "Balance the equation: $$N_2 + H_2 \\rightarrow NH_3$$", "hi": "समीकरण को संतुलित करें: $$N_2 + H_2 \\rightarrow NH_3$$" },
+      "opts": ["$$N_2 + H_2 \\rightarrow N_2H_2$$", "$$N + 3H \\rightarrow NH_3$$", "$$N_2 + 3H_2 \\rightarrow 2NH_3$$", "$$2N_2 + H_2 \\rightarrow 2NH$$"],
+      "correct": 2,
+      "explanation": { "en": "To balance the nitrogen atoms, you need 2 $$NH_3$$. This gives 6 hydrogen atoms on the right, so you need 3 $$H_2$$ on the left.", "hi": "नाइट्रोजन परमाणुओं को संतुलित करने के लिए, आपको 2 $$NH_3$$ की आवश्यकता है। यह दाईं ओर 6 हाइड्रोजन परमाणु देता है, इसलिए आपको बाईं ओर 3 $$H_2$$ की आवश्यकता है।" }
+    },
+    {
+      "q": { "en": "What type of reaction is $$2Mg + O_2 \\rightarrow 2MgO$$?", "hi": "$$2Mg + O_2 \\rightarrow 2MgO$$ किस प्रकार की अभिक्रिया है?" },
+      "opts": [
+        "Combination / संयोजन", 
+        "Decomposition / अपघटन", 
+        "Displacement / विस्थापन", 
+        "Double displacement / द्विविस्थापन"
+      ],
+      "correct": 0,
+      "explanation": { "en": "A combination reaction is a reaction in which two or more reactants combine to form a single product.", "hi": "एक संयोजन अभिक्रिया वह अभिक्रिया है जिसमें दो या दो से अधिक अभिकारक मिलकर एक ही उत्पाद बनाते हैं।" }
+    },
+    {
+      "q": { "en": "What does a triangle ($$\\Delta$$) symbol above the reaction arrow indicate?", "hi": "अभिक्रिया तीर के ऊपर एक त्रिभुज ($$\\Delta$$) प्रतीक क्या इंगित करता है?" },
+      "opts": [
+        "A catalyst is used / एक उत्प्रेरक का उपयोग किया जाता है", 
+        "The reaction is reversible / अभिक्रिया उत्क्रमणीय है", 
+        "Heat is supplied / ऊष्मा की आपूर्ति की जाती है", 
+        "A precipitate is formed / एक अवक्षेप बनता है"
+      ],
+      "correct": 2,
+      "explanation": { "en": "The delta symbol ($$\\Delta$$) over the arrow indicates that heat is required for the reaction to occur.", "hi": "तीर के ऊपर डेल्टा प्रतीक ($$\\Delta$$) इंगित करता है कि अभिक्रिया होने के लिए ऊष्मा की आवश्यकता है।" }
+    },
+    {
+      "q": { "en": "Balance the equation: $$Fe + H_2O \\rightarrow Fe_3O_4 + H_2$$", "hi": "समीकरण को संतुलित करें: $$Fe + H_2O \\rightarrow Fe_3O_4 + H_2$$" },
+      "opts": ["$$3Fe + 4H_2O \\rightarrow Fe_3O_4 + 4H_2$$", "$$Fe + H_2O \\rightarrow FeO + H_2$$", "$$2Fe + 3H_2O \\rightarrow Fe_2O_3 + 3H_2$$", "$$3Fe + H_2O \\rightarrow Fe_3O + H_2$$"],
+      "correct": 0,
+      "explanation": { "en": "To balance Fe, you need 3 on the left. To balance O, you need 4 $$H_2O$$. This gives 8 H on the left, so you need 4 $$H_2$$ on the right.", "hi": "Fe को संतुलित करने के लिए, आपको बाईं ओर 3 की आवश्यकता है। O को संतुलित करने के लिए, आपको 4 $$H_2O$$ की आवश्यकता है। यह बाईं ओर 8 H देता है, इसलिए आपको दाईं ओर 4 $$H_2$$ की आवश्यकता है।" }
+    },
+    {
+      "q": { "en": "What is a substance called that speeds up a reaction without being consumed?", "hi": "उस पदार्थ को क्या कहते हैं जो स्वयं खर्च हुए बिना अभिक्रिया की गति को तेज कर देता है?" },
+      "opts": ["Reactant / अभिकारक", "Product / उत्पाद", "Catalyst / उत्प्रेरक", "Inhibitor / अवरोधक"],
+      "correct": 2,
+      "explanation": { "en": "A catalyst is a substance that increases the rate of a chemical reaction without undergoing any permanent chemical change itself.", "hi": "उत्प्रेरक एक ऐसा पदार्थ है जो स्वयं किसी स्थायी रासायनिक परिवर्तन से गुजरे बिना रासायनिक अभिक्रिया की दर को बढ़ा देता है।" }
+    },
+    {
+      "q": { "en": "In a balanced chemical equation, which of the following is conserved?", "hi": "एक संतुलित रासायनिक समीकरण में, निम्नलिखित में से क्या संरक्षित रहता है?" },
+      "opts": [
+        "Number of molecules / अणुओं की संख्या", 
+        "Number of atoms / परमाणुओं की संख्या", 
+        "Volume / आयतन", 
+        "State of matter / पदार्थ की अवस्था"
+      ],
+      "correct": 1,
+      "explanation": { "en": "A balanced equation ensures that the number of atoms for each element is the same in the reactants and the products.", "hi": "एक संतुलित समीकरण यह सुनिश्चित करता है कि प्रत्येक तत्व के लिए परमाणुओं की संख्या अभिकारकों और उत्पादों में समान हो।" }
+    }
+  ]
+}

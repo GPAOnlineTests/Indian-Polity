@@ -1,0 +1,76 @@
+{
+  "testId": "CHEM-TEST-02",
+  "subjectId": "chemistry",
+  "topic": "Chemical Bonding and Structure",
+  "subtopic": "Ionic and Covalent Bonds",
+  "testNo": "02",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": { "en": "What type of chemical bond involves the transfer of electrons?", "hi": "किस प्रकार के रासायनिक बंध में इलेक्ट्रॉनों का स्थानांतरण शामिल होता है?" },
+      "opts": ["Ionic bond / आयनिक बंध", "Covalent bond / सहसंयोजक बंध", "Metallic bond / धात्विक बंध", "Hydrogen bond / हाइड्रोजन बंध"],
+      "correct": 0,
+      "explanation": { "en": "An ionic bond is formed by the complete transfer of valence electrons from a metal to a nonmetal.", "hi": "एक आयनिक बंध एक धातु से एक अधातु में संयोजी इलेक्ट्रॉनों के पूर्ण स्थानांतरण द्वारा बनता है।" }
+    },
+    {
+      "q": { "en": "Which type of bond is formed by the sharing of electrons between atoms?", "hi": "परमाणुओं के बीच इलेक्ट्रॉनों के साझाकरण से किस प्रकार का बंध बनता है?" },
+      "opts": ["Ionic bond / आयनिक बंध", "Covalent bond / सहसंयोजक बंध", "Metallic bond / धात्विक बंध", "Nuclear bond / नाभिकीय बंध"],
+      "correct": 1,
+      "explanation": { "en": "A covalent bond involves the sharing of electron pairs between atoms. These shared pairs are known as shared pairs or bonding pairs.", "hi": "एक सहसंयोजक बंध में परमाणुओं के बीच इलेक्ट्रॉन युग्मों का साझाकरण शामिल होता है। इन साझा युग्मों को साझा युग्म या बंध युग्म के रूप में जाना जाता है।" }
+    },
+    {
+      "q": { "en": "How many valence electrons does a carbon atom have?", "hi": "एक कार्बन परमाणु में कितने संयोजी इलेक्ट्रॉन होते हैं?" },
+      "opts": ["2", "4", "6", "8"],
+      "correct": 1,
+      "explanation": { "en": "Carbon is in Group 14 of the periodic table, so it has 4 valence electrons.", "hi": "कार्बन आवर्त सारणी के समूह 14 में है, इसलिए इसमें 4 संयोजी इलेक्ट्रॉन होते हैं।" }
+    },
+    {
+      "q": { "en": "What is the correct Lewis structure for Methane ($$CH_4$$)?", "hi": "मीथेन ($$CH_4$$) के लिए सही लुईस संरचना क्या है?" },
+      "opts": [
+        "C with 4 single bonds to H / C के साथ H से 4 एकल बंध", 
+        "C with 2 double bonds to H / C के साथ H से 2 द्विबंध", 
+        "H with 4 single bonds to C / H के साथ C से 4 एकल बंध", 
+        "C with one triple bond to H / C के साथ H से एक त्रिबंध"
+      ],
+      "correct": 0,
+      "explanation": { "en": "Carbon forms four single covalent bonds with four hydrogen atoms to complete its octet.", "hi": "कार्बन अपने अष्टक को पूरा करने के लिए चार हाइड्रोजन परमाणुओं के साथ चार एकल सहसंयोजक बंध बनाता है।" }
+    },
+    {
+      "q": { "en": "The bond in Sodium Chloride ($$NaCl$$) is:", "hi": "सोडियम क्लोराइड ($$NaCl$$) में बंध है:" },
+      "opts": ["Ionic / आयनिक", "Covalent / सहसंयोजक", "Polar Covalent / ध्रुवीय सहसंयोजक", "Metallic / धात्विक"],
+      "correct": 0,
+      "explanation": { "en": "Sodium (a metal) transfers one electron to Chlorine (a nonmetal), forming an ionic bond.", "hi": "सोडियम (एक धातु) एक इलेक्ट्रॉन को क्लोरीन (एक अधातु) में स्थानांतरित करता है, जिससे एक आयनिक बंध बनता है।" }
+    },
+    {
+      "q": { "en": "Which of the following molecules has a double bond?", "hi": "निम्नलिखित में से किस अणु में एक द्विबंध है?" },
+      "opts": ["$$H_2$$", "$$Cl_2$$", "$$O_2$$", "$$N_2$$"],
+      "correct": 2,
+      "explanation": { "en": "Oxygen ($$O_2$$) consists of two oxygen atoms sharing two pairs of electrons, forming a double bond.", "hi": "ऑक्सीजन ($$O_2$$) में दो ऑक्सीजन परमाणु होते हैं जो दो जोड़ी इलेक्ट्रॉनों को साझा करते हैं, जिससे एक द्विबंध बनता है।" }
+    },
+    {
+      "q": { "en": "What is the geometric shape of a water molecule ($$H_2O$$)?", "hi": "एक जल अणु ($$H_2O$$) की ज्यामितीय आकृति क्या है?" },
+      "opts": ["Linear / रैखिक", "Trigonal planar / त्रिकोणीय समतलीय", "Bent / मुड़ी हुई", "Tetrahedral / चतुष्फलकीय"],
+      "correct": 2,
+      "explanation": { "en": "Due to the two lone pairs of electrons on the oxygen atom, the shape of the water molecule is bent or V-shaped.", "hi": "ऑक्सीजन परमाणु पर इलेक्ट्रॉनों के दो एकाकी युग्मों के कारण, जल अणु की आकृति मुड़ी हुई या V-आकार की होती है।" }
+    },
+    {
+      "q": { "en": "An atom that has gained or lost electrons is called an:", "hi": "एक परमाणु जिसने इलेक्ट्रॉन प्राप्त किए हैं या खो दिए हैं, उसे कहा जाता है:" },
+      "opts": ["Isotope / समस्थानिक", "Molecule / अणु", "Ion / आयन", "Element / तत्व"],
+      "correct": 2,
+      "explanation": { "en": "An ion is an atom or molecule with a net electrical charge due to the loss or gain of one or more electrons.", "hi": "आयन एक परमाणु या अणु है जिस पर एक या अधिक इलेक्ट्रॉनों के खोने या प्राप्त होने के कारण शुद्ध विद्युत आवेश होता है।" }
+    },
+    {
+      "q": { "en": "Which type of bond is the strongest?", "hi": "किस प्रकार का बंध सबसे मजबूत होता है?" },
+      "opts": ["Single bond / एकल बंध", "Double bond / द्विबंध", "Triple bond / त्रिबंध", "All are equal / सभी बराबर हैं"],
+      "correct": 2,
+      "explanation": { "en": "A triple bond involves sharing three pairs of electrons and is stronger and shorter than a double or single bond.", "hi": "एक त्रिबंध में तीन जोड़ी इलेक्ट्रॉनों का साझाकरण शामिल होता है और यह एक द्विबंध या एकल बंध से अधिक मजबूत और छोटा होता है।" }
+    },
+    {
+      "q": { "en": "What is the term for an atom's ability to attract shared electrons in a covalent bond?", "hi": "एक सहसंयोजक बंध में साझा इलेक्ट्रॉनों को आकर्षित करने की एक परमाणु की क्षमता के लिए शब्द क्या है?" },
+      "opts": ["Ionization energy / आयनीकरण ऊर्जा", "Electron affinity / इलेक्ट्रॉन बंधुता", "Electronegativity / वैद्युतीयऋणात्मकता", "Atomic radius / परमाणु त्रिज्या"],
+      "correct": 2,
+      "explanation": { "en": "Electronegativity is a measure of the tendency of an atom to attract a bonding pair of electrons.", "hi": "वैद्युतीयऋणात्मकता एक परमाणु की एक बंधी जोड़ी इलेक्ट्रॉनों को आकर्षित करने की प्रवृत्ति का एक माप है।" }
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "testId": "POLITY-TEST-04",
+  "subjectId": "indian_polity",
+  "topic": "The Union Executive",
+  "subtopic": "President and Prime Minister",
+  "testNo": "04",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": {
+        "en": "How is the President of India elected?",
+        "hi": "भारत के राष्ट्रपति का चुनाव कैसे होता है?"
+      },
+      "opts": [
+        "Through direct election by all citizens who are eligible to vote in general elections. / आम चुनावों में मतदान करने के योग्य सभी नागरिकों द्वारा प्रत्यक्ष चुनाव के माध्यम से।",
+        "By the members of the Lok Sabha and Rajya Sabha through a simple majority vote. / लोकसभा और राज्य सभा के सदस्यों द्वारा साधारण बहुमत के वोट के माध्यम से।",
+        "By an electoral college consisting of the elected members of both Houses of Parliament and the elected members of the Legislative Assemblies of the States. / एक निर्वाचक मंडल द्वारा जिसमें संसद के दोनों सदनों के निर्वाचित सदस्य और राज्यों की विधान सभाओं के निर्वाचित सदस्य शामिल होते हैं।",
+        "By nomination from the party that holds the majority in the Lok Sabha, confirmed by the Chief Justice of India. / लोकसभा में बहुमत रखने वाली पार्टी द्वारा नामांकन से, जिसकी पुष्टि भारत के मुख्य न्यायाधीश द्वारा की जाती है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The President is elected indirectly by an electoral college using the system of proportional representation by means of a single transferable vote. The electoral college includes elected MPs from both houses and elected MLAs from all states and the UTs of Delhi and Puducherry.",
+        "hi": "राष्ट्रपति का चुनाव एकल संक्रमणीय मत के माध्यम से आनुपातिक प्रतिनिधित्व प्रणाली का उपयोग करके एक निर्वाचक मंडल द्वारा अप्रत्यक्ष रूप से किया जाता है। निर्वाचक मंडल में दोनों सदनों के निर्वाचित सांसद और सभी राज्यों और दिल्ली और पुडुचेरी के केंद्र शासित प्रदेशों के निर्वाचित विधायक शामिल होते हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the primary role of the Prime Minister of India?",
+        "hi": "भारत के प्रधान मंत्री की प्राथमिक भूमिका क्या है?"
+      },
+      "opts": [
+        "To act as the ceremonial head of the state and the supreme commander of the armed forces. / राज्य के औपचारिक प्रमुख और सशस्त्र बलों के सर्वोच्च कमांडर के रूप में कार्य करना।",
+        "To preside over the proceedings of the Rajya Sabha as its ex-officio chairman. / राज्य सभा के पदेन सभापति के रूप में उसकी कार्यवाही की अध्यक्षता करना।",
+        "To head the Council of Ministers, advise the President, and act as the real executive authority. / मंत्रिपरिषद का नेतृत्व करना, राष्ट्रपति को सलाह देना और वास्तविक कार्यकारी प्राधिकारी के रूप में कार्य करना।",
+        "To interpret the constitution and laws of the land as the head of the judiciary. / न्यायपालिका के प्रमुख के रूप में देश के संविधान और कानूनों की व्याख्या करना।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Prime Minister is the real executive authority (de facto executive). The PM is the head of the government and the Council of Ministers and acts as the chief advisor to the President.",
+        "hi": "प्रधान मंत्री वास्तविक कार्यकारी प्राधिकारी (डी फैक्टो कार्यकारी) है। पीएम सरकार और मंत्रिपरिषद का प्रमुख होता है और राष्ट्रपति के मुख्य सलाहकार के रूप में कार्य करता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The Council of Ministers is collectively responsible to which body?",
+        "hi": "मंत्रिपरिषद सामूहिक रूप से किस निकाय के प्रति उत्तरदायी है?"
+      },
+      "opts": [
+        "The President of India, who appoints them. / भारत के राष्ट्रपति, जो उन्हें नियुक्त करते हैं।",
+        "The Rajya Sabha, the upper house of the Parliament. / राज्य सभा, संसद का ऊपरी सदन।",
+        "The Lok Sabha, the house of the people. / लोकसभा, जनता का सदन।",
+        "The Supreme Court of India, for all their decisions. / भारत का सर्वोच्च न्यायालय, उनके सभी निर्णयों के लिए।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "According to Article 75(3) of the Constitution, the Council of Ministers shall be collectively responsible to the House of the People (Lok Sabha). This means the government must resign if it loses a vote of no-confidence in the Lok Sabha.",
+        "hi": "संविधान के अनुच्छेद 75(3) के अनुसार, मंत्रिपरिषद लोक सभा (हाउस ऑफ द पीपल) के प्रति सामूहिक रूप से उत्तरदायी होगी। इसका मतलब है कि अगर सरकार लोकसभा में अविश्वास प्रस्ताव हार जाती है तो उसे इस्तीफा देना होगा।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does the 'Pardoning Power' of the President under Article 72 include?",
+        "hi": "अनुच्छेद 72 के तहत राष्ट्रपति की 'क्षमादान शक्ति' में क्या शामिल है?"
+      },
+      "opts": [
+        "The power to pardon only civil offenses but not criminal convictions. / केवल दीवानी अपराधों को क्षमा करने की शक्ति, लेकिन आपराधिक दोषसिद्धि को नहीं।",
+        "The power to pardon, reprieve, respite, or remit punishment, or to suspend, remit or commute the sentence of any person convicted of any offense, including a death sentence. / किसी भी अपराध के लिए दोषी ठहराए गए किसी भी व्यक्ति की सजा को क्षमा, प्रविलंबन, विराम या परिहार करने, या निलंबित, परिहार या लघुकरण करने की शक्ति, जिसमें मृत्युदंड भी शामिल है।",
+        "The power to overturn judgments of the Supreme Court if they are deemed unjust. / सर्वोच्च न्यायालय के निर्णयों को पलटने की शक्ति यदि उन्हें अन्यायपूर्ण माना जाता है।",
+        "The power to grant pardons only on the advice of the Chief Justice of India. / केवल भारत के मुख्य न्यायाधीश की सलाह पर क्षमादान देने की शक्ति।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Article 72 gives the President the power to grant pardons, reprieves, respites or remissions of punishment or to suspend, remit or commute the sentence of any person convicted of any offence. This power is extensive and includes cases involving court-martial and death sentences.",
+        "hi": "अनुच्छेद 72 राष्ट्रपति को किसी भी अपराध के लिए दोषी ठहराए गए किसी भी व्यक्ति की सजा को क्षमा, प्रविलंबन, विराम या परिहार करने या निलंबित, परिहार या लघुकरण करने की शक्ति देता है। यह शक्ति व्यापक है और इसमें कोर्ट-मार्शल और मृत्युदंड से जुड़े मामले शामिल हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "Who administers the oath of office to the Prime Minister of India?",
+        "hi": "भारत के प्रधान मंत्री को पद की शपथ कौन दिलाता है?"
+      },
+      "opts": [
+        "The Chief Justice of India. / भारत के मुख्य न्यायाधीश।",
+        "The outgoing Prime Minister. / निवर्तमान प्रधान मंत्री।",
+        "The Speaker of the Lok Sabha. / लोकसभा के अध्यक्ष।",
+        "The President of India. / भारत के राष्ट्रपति।"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "The President of India appoints the Prime Minister and also administers the oaths of office and secrecy to the Prime Minister.",
+        "hi": "भारत के राष्ट्रपति प्रधान मंत्री की नियुक्ति करते हैं और प्रधान मंत्री को पद और गोपनीयता की शपथ भी दिलाते हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "The President of India can be removed from office through a process known as:",
+        "hi": "भारत के राष्ट्रपति को किस प्रक्रिया के माध्यम से पद से हटाया जा सकता है?"
+      },
+      "opts": [
+        "A vote of no-confidence passed by the Lok Sabha. / लोकसभा द्वारा पारित अविश्वास प्रस्ताव।",
+        "A resolution passed by the Supreme Court for violation of the Constitution. / संविधान के उल्लंघन के लिए सर्वोच्च न्यायालय द्वारा पारित एक प्रस्ताव।",
+        "Impeachment, for 'violation of the Constitution', initiated by either House of Parliament. / महाभियोग, 'संविधान के उल्लंघन' के लिए, संसद के किसी भी सदन द्वारा शुरू किया गया।",
+        "A direct recall referendum by the people of India. / भारत के लोगों द्वारा प्रत्यक्ष रिकॉल जनमत संग्रह।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The President can be removed from office by a process of impeachment as laid out in Article 61. The charge can be initiated by either House of Parliament and must be passed by a majority of not less than two-thirds of the total membership of that House.",
+        "hi": "राष्ट्रपति को अनुच्छेद 61 में निर्धारित महाभियोग की प्रक्रिया द्वारा पद से हटाया जा सकता है। आरोप संसद के किसी भी सदन द्वारा शुरू किया जा सकता है और उस सदन की कुल सदस्यता के कम से कम दो-तिहाई बहुमत से पारित होना चाहिए।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the primary condition for a person to be appointed as the Prime Minister of India?",
+        "hi": "किसी व्यक्ति को भारत के प्रधान मंत्री के रूप में नियुक्त किए जाने की प्राथमिक शर्त क्या है?"
+      },
+      "opts": [
+        "The person must have previously served as the Chief Minister of a state. / व्यक्ति को पहले किसी राज्य के मुख्यमंत्री के रूप में कार्य करना चाहिए।",
+        "The person must be the leader of the political party that holds a majority of seats in the Lok Sabha. / व्यक्ति उस राजनीतिक दल का नेता होना चाहिए जिसके पास लोकसभा में बहुमत की सीटें हों।",
+        "The person must be at least 40 years of age and a graduate from a recognized university. / व्यक्ति की आयु कम से कम 40 वर्ष होनी चाहिए और वह किसी मान्यता प्राप्त विश्वविद्यालय से स्नातक होना चाहिए।",
+        "The person must be a member of the Rajya Sabha, not the Lok Sabha. / व्यक्ति राज्य सभा का सदस्य होना चाहिए, लोकसभा का नहीं।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The President appoints the leader of the majority party or coalition in the Lok Sabha as the Prime Minister. If no single party has a clear majority, the President appoints a person who is most likely to secure a majority vote in the house.",
+        "hi": "राष्ट्रपति लोकसभा में बहुमत वाली पार्टी या गठबंधन के नेता को प्रधान मंत्री के रूप में नियुक्त करता है। यदि किसी एक दल को स्पष्ट बहुमत नहीं मिलता है, तो राष्ट्रपति ऐसे व्यक्ति को नियुक्त करता है जिसके सदन में बहुमत का वोट हासिल करने की सबसे अधिक संभावना होती है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The power of the President to promulgate Ordinances is a:",
+        "hi": "राष्ट्रपति की अध्यादेश प्रख्यापित करने की शक्ति एक है:"
+      },
+      "opts": [
+        "Executive power, used to implement laws passed by the Parliament. / कार्यकारी शक्ति, जिसका उपयोग संसद द्वारा पारित कानूनों को लागू करने के लिए किया जाता है।",
+        "Legislative power, used to make laws when Parliament is not in session. / विधायी शक्ति, जिसका उपयोग तब कानून बनाने के लिए किया जाता है जब संसद सत्र में नहीं होती है।",
+        "Judicial power, used to interpret laws in case of ambiguity. / न्यायिक शक्ति, जिसका उपयोग अस्पष्टता की स्थिति में कानूनों की व्याख्या करने के लिए किया जाता है।",
+        "Emergency power, which can only be used during a national emergency. / आपातकालीन शक्ति, जिसका उपयोग केवल राष्ट्रीय आपातकाल के दौरान किया जा सकता है।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Under Article 123, the President has the legislative power to issue Ordinances when both Houses of Parliament are not in session and immediate action is needed. These ordinances have the same force as an Act of Parliament but must be approved by Parliament within six weeks of its reassembly.",
+        "hi": "अनुच्छेद 123 के तहत, राष्ट्रपति के पास अध्यादेश जारी करने की विधायी शक्ति है जब संसद के दोनों सदन सत्र में नहीं होते हैं और तत्काल कार्रवाई की आवश्यकता होती है। इन अध्यादेशों का बल संसद के एक अधिनियम के समान होता है, लेकिन संसद द्वारा इसके पुन: समवेत होने के छह सप्ताह के भीतर अनुमोदित किया जाना चाहिए।"
+      }
+    },
+    {
+      "q": {
+        "en": "Who acts as the President of India in the absence of both the President and the Vice-President?",
+        "hi": "राष्ट्रपति और उपराष्ट्रपति दोनों की अनुपस्थिति में भारत के राष्ट्रपति के रूप में कौन कार्य करता है?"
+      },
+      "opts": [
+        "The Speaker of the Lok Sabha. / लोकसभा के अध्यक्ष।",
+        "The Prime Minister of India. / भारत के प्रधान मंत्री।",
+        "The Chief Justice of India. / भारत के मुख्य न्यायाधीश।",
+        "The senior-most Governor of a state. / किसी राज्य का वरिष्ठतम राज्यपाल।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "According to the President (Discharge of Functions) Act, 1969, if the offices of both the President and Vice-President fall vacant, the Chief Justice of India (or the senior-most Judge of the Supreme Court, if the CJI is unavailable) acts as the President.",
+        "hi": "राष्ट्रपति (कृत्यों का निर्वहन) अधिनियम, 1969 के अनुसार, यदि राष्ट्रपति और उपराष्ट्रपति दोनों के पद रिक्त हो जाते हैं, तो भारत के मुख्य न्यायाधीश (या यदि सीजेआई उपलब्ध नहीं हैं तो सर्वोच्च न्यायालय के वरिष्ठतम न्यायाधीश) राष्ट्रपति के रूप में कार्य करते हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "All executive actions of the Government of India are formally taken in whose name?",
+        "hi": "भारत सरकार की सभी कार्यकारी कार्रवाइयाँ औपचारिक रूप से किसके नाम पर की जाती हैं?"
+      },
+      "opts": [
+        "In the name of the Prime Minister. / प्रधान मंत्री के नाम पर।",
+        "In the name of the Parliament. / संसद के नाम पर।",
+        "In the name of the President. / राष्ट्रपति के नाम पर।",
+        "In the name of the Council of Ministers. / मंत्रिपरिषद के नाम पर।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Article 77 of the Constitution states that all executive actions of the Government of India shall be expressed to be taken in the name of the President. The President is the de jure (constitutional) head of the Executive.",
+        "hi": "संविधान के अनुच्छेद 77 में कहा गया है कि भारत सरकार की सभी कार्यकारी कार्रवाइयाँ राष्ट्रपति के नाम से की गई कही जाएँगी। राष्ट्रपति कार्यपालिका का विधि सम्मत (संवैधानिक) प्रमुख होता है।"
+      }
+    }
+  ]
+}

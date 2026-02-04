@@ -1,0 +1,181 @@
+{
+  "testId": "POLITY-TEST-01",
+  "subjectId": "indian_polity",
+  "topic": "The Constitution of India",
+  "subtopic": "Preamble and Basic Structure",
+  "testNo": "01",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": {
+        "en": "Which landmark case led the Supreme Court to declare the 'Basic Structure' doctrine, stating that Parliament cannot alter the fundamental framework of the Constitution?",
+        "hi": "किस ऐतिहासिक मामले में सर्वोच्च न्यायालय ने 'मूल संरचना' सिद्धांत की घोषणा की, जिसमें कहा गया कि संसद संविधान के मौलिक ढांचे में परिवर्तन नहीं कर सकती है?"
+      },
+      "opts": [
+        "The Golaknath case, which initially held that Fundamental Rights were transcendental and could not be amended by the Parliament at all. / गोलकनाथ मामला, जिसमें शुरू में यह माना गया था कि मौलिक अधिकार सर्वोपरि हैं और संसद द्वारा उनमें बिल्कुल भी संशोधन नहीं किया जा सकता है।",
+        "The Shankari Prasad case, where the court first upheld the absolute power of Parliament to amend any part of the Constitution, including Fundamental Rights. / शंकरी प्रसाद मामला, जहां अदालत ने पहली बार मौलिक अधिकारों सहित संविधान के किसी भी हिस्से में संशोधन करने की संसद की पूर्ण शक्ति को बरकरार रखा था।",
+        "The Kesavananda Bharati case, which established the doctrine of Basic Structure, creating a balance between parliamentary sovereignty and constitutional supremacy. / केशवानंद भारती मामला, जिसने मूल संरचना के सिद्धांत को स्थापित किया, जिससे संसदीय संप्रभुता और संवैधानिक सर्वोच्चता के बीच संतुलन बना।",
+        "The Minerva Mills case, which further strengthened the Basic Structure doctrine by striking down clauses that gave unlimited amending power to the Parliament. / मिनर्वा मिल्स मामला, जिसने संसद को असीमित संशोधन शक्ति देने वाले खंडों को रद्द करके मूल संरचना सिद्धांत को और मजबूत किया।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Kesavananda Bharati vs. State of Kerala case in 1973 is the most significant. The Supreme Court ruled that while Parliament has the power to amend the Constitution, it cannot alter its 'basic structure' or 'essential features'.",
+        "hi": "1973 में केशवानंद भारती बनाम केरल राज्य मामला सबसे महत्वपूर्ण है। सर्वोच्च न्यायालय ने फैसला सुनाया कि यद्यपि संसद को संविधान में संशोधन करने की शक्ति है, लेकिन वह इसकी 'मूल संरचना' या 'आवश्यक विशेषताओं' को नहीं बदल सकती है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The terms 'Socialist' and 'Secular' were added to the Preamble of the Indian Constitution by which amendment?",
+        "hi": "भारतीय संविधान की प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्द किस संशोधन द्वारा जोड़े गए थे?"
+      },
+      "opts": [
+        "The 44th Amendment Act, 1978, which reversed many of the controversial provisions introduced by the 42nd Amendment. / 44वां संशोधन अधिनियम, 1978, जिसने 42वें संशोधन द्वारा शुरू किए गए कई विवादास्पद प्रावधानों को उलट दिया।",
+        "The 42nd Amendment Act, 1976, also known as the 'Mini-Constitution', which made widespread changes during the Emergency. / 42वां संशोधन अधिनियम, 1976, जिसे 'लघु-संविधान' के रूप में भी जाना जाता है, जिसने आपातकाल के दौरान व्यापक परिवर्तन किए।",
+        "The 1st Amendment Act, 1951, which introduced measures to address issues related to land reforms and freedom of speech. / पहला संशोधन अधिनियम, 1951, जिसने भूमि सुधारों और भाषण की स्वतंत्रता से संबंधित मुद्दों को हल करने के उपाय पेश किए।",
+        "The 24th Amendment Act, 1971, which affirmed the Parliament's power to amend any part of the Constitution. / 24वां संशोधन अधिनियम, 1971, जिसने संविधान के किसी भी हिस्से में संशोधन करने की संसद की शक्ति की पुष्टि की।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The 42nd Amendment, enacted in 1976 during the Emergency, added the words 'Socialist', 'Secular', and 'Integrity' to the Preamble.",
+        "hi": "1976 में आपातकाल के दौरान अधिनियमित 42वें संशोधन ने प्रस्तावना में 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े।"
+      }
+    },
+    {
+      "q": {
+        "en": "What does the term 'Republic' in the Preamble of India signify?",
+        "hi": "भारत की प्रस्तावना में 'गणराज्य' शब्द का क्या अर्थ है?"
+      },
+      "opts": [
+        "That India is a supreme power and is not subject to the control of any external power. / कि भारत एक सर्वोच्च शक्ति है और किसी भी बाहरी शक्ति के नियंत्रण के अधीन नहीं है।",
+        "That the head of the state, the President, is an elected representative and not a hereditary monarch. / कि राज्य का मुखिया, राष्ट्रपति, एक निर्वाचित प्रतिनिधि होता है, न कि वंशानुगत राजा।",
+        "That political power is vested in the people and their elected representatives. / कि राजनीतिक शक्ति लोगों और उनके निर्वाचित प्रतिनिधियों में निहित है।",
+        "That all citizens are equal before the law and no citizen can be discriminated against on any grounds. / कि सभी नागरिक कानून के समक्ष समान हैं और किसी भी नागरिक के साथ किसी भी आधार पर भेदभाव नहीं किया जा सकता है।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "A republic means that the head of the state is elected, directly or indirectly, for a fixed tenure. In India, the President is the head of the state and is elected indirectly.",
+        "hi": "गणराज्य का अर्थ है कि राज्य का मुखिया एक निश्चित कार्यकाल के लिए प्रत्यक्ष या अप्रत्य-क्ष रूप से चुना जाता है। भारत में, राष्ट्रपति राज्य का मुखिया होता है और अप्रत्यक्ष रूप से चुना जाता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The ideal of 'Justice - social, economic, and political' in the Preamble has been taken from which historical event?",
+        "hi": "प्रस्तावना में 'न्याय - सामाजिक, आर्थिक और राजनीतिक' का आदर्श किस ऐतिहासिक घटना से लिया गया है?"
+      },
+      "opts": [
+        "The American Revolution, which emphasized individual liberties and democratic governance. / अमेरिकी क्रांति, जिसने व्यक्तिगत स्वतंत्रता और लोकतांत्रिक शासन पर जोर दिया।",
+        "The French Revolution, which championed the ideals of liberty, equality, and fraternity. / फ्रांसीसी क्रांति, जिसने स्वतंत्रता, समानता और बंधुत्व के आदर्शों का समर्थन किया।",
+        "The Russian Revolution of 1917, which focused on establishing a state that ensures social, economic, and political justice for all its citizens. / 1917 की रूसी क्रांति, जिसने एक ऐसे राज्य की स्थापना पर ध्यान केंद्रित किया जो अपने सभी नागरिकों के लिए सामाजिक, आर्थिक और राजनीतिक न्याय सुनिश्चित करता है।",
+        "The Glorious Revolution of England, which established the supremacy of the Parliament over the monarchy. / इंग्लैंड की गौरवशाली क्रांति, जिसने राजशाही पर संसद की सर्वोच्चता स्थापित की।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The ideals of social, economic, and political justice in the Preamble are inspired by the Russian Revolution (1917).",
+        "hi": "प्रस्तावना में सामाजिक, आर्थिक और राजनीतिक न्याय के आदर्श रूसी क्रांति (1917) से प्रेरित हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which of the following is considered a part of the 'Basic Structure' of the Indian Constitution?",
+        "hi": "निम्नलिखित में से किसे भारतीय संविधान की 'मूल संरचना' का हिस्सा माना जाता है?"
+      },
+      "opts": [
+        "The specific details of tax collection procedures and financial regulations. / कर संग्रह प्रक्रियाओं और वित्तीय विनियमों का विशिष्ट विवरण।",
+        "The power of Parliament to create new states or alter the boundaries of existing states. / संसद की नए राज्य बनाने या मौजूदा राज्यों की सीमाओं को बदलने की शक्ति।",
+        "The principle of judicial review and the supremacy of the Constitution. / न्यायिक समीक्षा का सिद्धांत और संविधान की सर्वोच्चता।",
+        "The procedures for the appointment of civil servants through the Union Public Service Commission (UPSC). / संघ लोक सेवा आयोग (यूपीएससी) के माध्यम से सिविल सेवकों की नियुक्ति की प्रक्रिया।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Supreme Court has, through various judgments, identified several features as part of the Basic Structure, including the Supremacy of the Constitution, Rule of law, Judicial review, and the principle of Separation of Powers.",
+        "hi": "सर्वोच्च न्यायालय ने विभिन्न निर्णयों के माध्यम से कई विशेषताओं को मूल संरचना के हिस्से के रूप में पहचाना है, जिसमें संविधान की सर्वोच्चता, कानून का शासन, न्यायिक समीक्षा और शक्तियों के पृथक्करण का सिद्धांत शामिल है।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the primary source of legal and political authority in India as stated in the Preamble?",
+        "hi": "प्रस्तावना में बताए अनुसार भारत में कानूनी और राजनीतिक अधिकार का प्राथमिक स्रोत क्या है?"
+      },
+      "opts": [
+        "The Parliament of India, which is the supreme legislative body of the country. / भारत की संसद, जो देश की सर्वोच्च विधायी संस्था है।",
+        "The Constitution of India, which lays down the framework of the nation's governance. / भारत का संविधान, जो राष्ट्र के शासन की रूपरेखा निर्धारित करता है।",
+        "The People of India, from whom the Constitution derives all its authority. / भारत के लोग, जिनसे संविधान अपने सभी अधिकार प्राप्त करता है।",
+        "The Supreme Court of India, which is the final interpreter of the Constitution. / भारत का सर्वोच्च न्यायालय, जो संविधान का अंतिम व्याख्याकार है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Preamble begins with the phrase 'WE, THE PEOPLE OF INDIA...', which signifies that the ultimate sovereignty lies with the people and the Constitution is created by and for them.",
+        "hi": "प्रस्तावना 'हम, भारत के लोग...' वाक्यांश से शुरू होती है, जो यह दर्शाता है कि अंतिम संप्रभुता लोगों में निहित है और संविधान उनके द्वारा और उनके लिए बनाया गया है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The objective of 'Fraternity' mentioned in the Preamble aims to assure which two things?",
+        "hi": "प्रस्तावना में उल्लिखित 'बंधुत्व' का उद्देश्य किन दो बातों को सुनिश्चित करना है?"
+      },
+      "opts": [
+        "The sovereignty of the nation and the wealth of its citizens. / राष्ट्र की संप्रभुता और उसके नागरिकों की संपत्ति।",
+        "The dignity of the individual and the unity and integrity of the nation. / व्यक्ति की गरिमा और राष्ट्र की एकता और अखंडता।",
+        "Economic equality and the political rights of every individual. / आर्थिक समानता और प्रत्येक व्यक्ति के राजनीतिक अधिकार।",
+        "Freedom of religion and the cultural rights of minorities. / धर्म की स्वतंत्रता और अल्पसंख्यकों के सांस्कृतिक अधिकार।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Preamble explicitly states that fraternity aims to assure 'the dignity of the individual and the unity and integrity of the Nation'.",
+        "hi": "प्रस्तावना स्पष्ट रूप से कहती है कि बंधुत्व का उद्देश्य 'व्यक्ति की गरिमा और राष्ट्र की एकता और अखंडता' सुनिश्चित करना है।"
+      }
+    },
+    {
+      "q": {
+        "en": "Is the Preamble to the Constitution legally enforceable in a court of law?",
+        "hi": "क्या संविधान की प्रस्तावना कानून की अदालत में कानूनी रूप से लागू करने योग्य है?"
+      },
+      "opts": [
+        "Yes, it is the most important part of the Constitution and all its provisions can be directly enforced. / हाँ, यह संविधान का सबसे महत्वपूर्ण हिस्सा है और इसके सभी प्रावधानों को सीधे लागू किया जा सकता है।",
+        "No, it is non-justiciable, meaning its provisions are not enforceable in courts of law, but it serves as a guide for interpreting the Constitution. / नहीं, यह गैर-न्यायोचित है, जिसका अर्थ है कि इसके प्रावधान कानून की अदालतों में लागू करने योग्य नहीं हैं, लेकिन यह संविधान की व्याख्या के लिए एक मार्गदर्शक के रूप में कार्य करता है।",
+        "Only certain parts of the Preamble, like 'Secularism' and 'Socialism', are enforceable. / प्रस्तावना के केवल कुछ हिस्से, जैसे 'पंथनिरपेक्षता' और 'समाजवाद', ही लागू करने योग्य हैं।",
+        "It is enforceable only if the Parliament passes a specific law to make it so. / यह केवल तभी लागू करने योग्य है जब संसद इसे ऐसा बनाने के लिए एक विशिष्ट कानून पारित करती है।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Supreme Court has held that the Preamble is not a source of power nor a prohibition upon the powers of legislature. It is non-justiciable. However, it can be used to understand the ambiguity in the provisions of the Constitution.",
+        "hi": "सर्वोच्च न्यायालय ने माना है कि प्रस्तावना न तो शक्ति का स्रोत है और न ही विधायिका की शक्तियों पर कोई रोक है। यह गैर-न्यायोचित है। हालाँकि, इसका उपयोग संविधान के प्रावधानों में अस्पष्टता को समझने के लिए किया जा सकता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The concept of a written constitution and the preamble was first adopted by which country, influencing India's choice?",
+        "hi": "लिखित संविधान और प्रस्तावना की अवधारणा सबसे पहले किस देश द्वारा अपनाई गई थी, जिसने भारत की पसंद को प्रभावित किया?"
+      },
+      "opts": [
+        "The United Kingdom, which has a long but unwritten constitutional tradition based on conventions. / यूनाइटेड किंगडम, जिसकी परंपराओं पर आधारित एक लंबी लेकिन अलिखित संवैधानिक परंपरा है।",
+        "The United States of America, whose constitution, beginning with 'We the people', was the first of its kind. / संयुक्त राज्य अमेरिका, जिसका संविधान, 'हम लोग' से शुरू होता है, अपनी तरह का पहला था।",
+        "France, which introduced constitutional principles through its Declaration of the Rights of Man and of the Citizen. / फ्रांस, जिसने मनुष्य और नागरिक के अधिकारों की घोषणा के माध्यम से संवैधानिक सिद्धांतों की शुरुआत की।",
+        "Canada, whose constitution was also framed under the British parliamentary system. / कनाडा, जिसका संविधान भी ब्रिटिश संसदीय प्रणाली के तहत बनाया गया था।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The United States of America was the first country to adopt a written constitution that also included a preamble, setting a precedent that was followed by many other nations, including India.",
+        "hi": "संयुक्त राज्य अमेरिका पहला देश था जिसने एक लिखित संविधान अपनाया जिसमें एक प्रस्तावना भी शामिल थी, जिसने एक मिसाल कायम की जिसका भारत सहित कई अन्य देशों ने अनुसरण किया।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which of the following phrases correctly describes the date of adoption mentioned in the Preamble of the Indian Constitution?",
+        "hi": "निम्नलिखित में से कौन सा वाक्यांश भारतीय संविधान की प्रस्तावना में उल्लिखित अंगीकरण की तिथि का सही वर्णन करता है?"
+      },
+      "opts": [
+        "This 26th day of January, 1950, when the Constitution officially came into force. / यह 26 जनवरी, 1950 का दिन, जब संविधान आधिकारिक रूप से लागू हुआ।",
+        "This 15th day of August, 1947, when India achieved its independence from British rule. / यह 15 अगस्त, 1947 का दिन, जब भारत ने ब्रिटिश शासन से अपनी स्वतंत्रता प्राप्त की।",
+        "This 26th day of November, 1949, when the Constituent Assembly adopted, enacted, and gave the Constitution to themselves. / यह 26 नवंबर, 1949 का दिन, जब संविधान सभा ने संविधान को अंगीकार, अधिनियमित और आत्मार्पित किया।",
+        "This 9th day of December, 1946, when the Constituent Assembly held its first meeting. / यह 9 दिसंबर, 1946 का दिन, जब संविधान सभा की पहली बैठक हुई।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Preamble explicitly mentions the date as the 26th day of November, 1949, which is the date the Constitution was adopted by the Constituent Assembly. It came into force on January 26, 1950.",
+        "hi": "प्रस्तावना में स्पष्ट रूप से 26 नवंबर, 1949 की तारीख का उल्लेख है, जो वह तारीख है जब संविधान सभा द्वारा संविधान को अपनाया गया था। यह 26 जनवरी, 1950 को लागू हुआ।"
+      }
+    }
+  ]
+}

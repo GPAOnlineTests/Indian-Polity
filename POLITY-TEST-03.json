@@ -1,0 +1,181 @@
+{
+  "testId": "POLITY-TEST-03",
+  "subjectId": "indian_polity",
+  "topic": "The Union Legislature",
+  "subtopic": "Parliament (Lok Sabha & Rajya Sabha)",
+  "testNo": "03",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": {
+        "en": "What is the maximum permissible strength of the Rajya Sabha as stipulated in the Constitution of India?",
+        "hi": "भारत के संविधान में निर्धारित राज्य सभा की अधिकतम अनुमेय शक्ति क्या है?"
+      },
+      "opts": [
+        "552 members, of which 530 are from states, 20 from UTs, and 2 nominated by the President. / 552 सदस्य, जिनमें से 530 राज्यों से, 20 केंद्र शासित प्रदेशों से और 2 राष्ट्रपति द्वारा मनोनीत होते हैं।",
+        "245 members, which is the current strength including 233 elected and 12 nominated members. / 245 सदस्य, जो 233 निर्वाचित और 12 मनोनीत सदस्यों सहित वर्तमान शक्ति है।",
+        "250 members, of which 238 are to be representatives of the states and union territories and 12 are nominated by the President. / 250 सदस्य, जिनमें से 238 राज्यों और केंद्र शासित प्रदेशों के प्रतिनिधि होने हैं और 12 राष्ट्रपति द्वारा मनोनीत होते हैं।",
+        "543 members, which represents the total number of elected members in the Lok Sabha. / 543 सदस्य, जो लोकसभा में निर्वाचित सदस्यों की कुल संख्या का प्रतिनिधित्व करता है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Article 80 of the Constitution lays down the maximum strength of Rajya Sabha as 250, out of which 12 members are nominated by the President and 238 are representatives of the States and of the two Union Territories.",
+        "hi": "संविधान का अनुच्छेद 80 राज्य सभा की अधिकतम शक्ति 250 निर्धारित करता है, जिसमें से 12 सदस्य राष्ट्रपति द्वारा मनोनीत किए जाते हैं और 238 राज्यों और दो केंद्र शासित प्रदेशों के प्रतिनिधि होते हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "Who has the power to preside over a joint sitting of the two Houses of Parliament?",
+        "hi": "संसद के दोनों सदनों की संयुक्त बैठक की अध्यक्षता करने की शक्ति किसके पास है?"
+      },
+      "opts": [
+        "The President of India, who summons the joint sitting. / भारत के राष्ट्रपति, जो संयुक्त बैठक बुलाते हैं।",
+        "The Vice-President of India, as the ex-officio Chairman of the Rajya Sabha. / भारत के उपराष्ट्रपति, राज्य सभा के पदेन सभापति के रूप में।",
+        "The Speaker of the Lok Sabha. / लोकसभा के अध्यक्ष।",
+        "The Prime Minister of India, as the leader of the house in Lok Sabha. / भारत के प्रधान मंत्री, लोकसभा में सदन के नेता के रूप में।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "According to Article 118(4) of the Constitution, the Speaker of the Lok Sabha presides over a joint sitting of the two houses. In the absence of the Speaker, the Deputy Speaker of the Lok Sabha presides.",
+        "hi": "संविधान के अनुच्छेद 118(4) के अनुसार, लोकसभा का अध्यक्ष दोनों सदनों की संयुक्त बैठक की अध्यक्षता करता है। अध्यक्ष की अनुपस्थिति में, लोकसभा का उपाध्यक्ष अध्यक्षता करता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "A Money Bill can only be introduced in which house of the Parliament?",
+        "hi": "धन विधेयक संसद के किस सदन में ही पेश किया जा सकता है?"
+      },
+      "opts": [
+        "It can be introduced in either the Lok Sabha or the Rajya Sabha. / इसे लोकसभा या राज्य सभा में से किसी में भी पेश किया जा सकता है।",
+        "It must be introduced in the Rajya Sabha first, as it is the council of states. / इसे पहले राज्य सभा में पेश किया जाना चाहिए, क्योंकि यह राज्यों की परिषद है।",
+        "It can only be introduced in the Lok Sabha, with the prior recommendation of the President. / इसे केवल लोकसभा में, राष्ट्रपति की पूर्व सिफारिश के साथ ही पेश किया जा सकता है।",
+        "It is introduced simultaneously in both houses to ensure quick passage. / इसे त्वरित पारित सुनिश्चित करने के लिए दोनों सदनों में एक साथ पेश किया जाता है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "As per Article 110 of the Constitution, a Money Bill can only originate in the Lok Sabha. The Rajya Sabha cannot reject or amend a Money Bill; it can only make recommendations, which the Lok Sabha may or may not accept.",
+        "hi": "संविधान के अनुच्छेद 110 के अनुसार, धन विधेयक केवल लोकसभा में ही उत्पन्न हो सकता है। राज्य सभा धन विधेयक को अस्वीकार या संशोधित नहीं कर सकती है; यह केवल सिफारिशें कर सकती है, जिसे लोकसभा स्वीकार कर भी सकती है और नहीं भी।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the term of a member of the Rajya Sabha?",
+        "hi": "राज्य सभा के सदस्य का कार्यकाल कितना होता है?"
+      },
+      "opts": [
+        "Five years, the same as the term of the Lok Sabha. / पांच वर्ष, लोकसभा के कार्यकाल के समान।",
+        "Six years, with one-third of the members retiring every two years. / छह वर्ष, जिसमें एक-तिहाई सदस्य हर दो साल में सेवानिवृत्त होते हैं।",
+        "It is not fixed and depends on the pleasure of the President of India. / यह निश्चित नहीं है और भारत के राष्ट्रपति के प्रसादपर्यंत पर निर्भर करता है।",
+        "Four years, to ensure continuous rotation and fresh representation. / चार वर्ष, ताकि निरंतर रोटेशन और ताजा प्रतिनिधित्व सुनिश्चित हो सके।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The Rajya Sabha is a permanent body and is not subject to dissolution. Members are elected for a term of six years. One-third of its members retire at the expiration of every second year.",
+        "hi": "राज्य सभा एक स्थायी निकाय है और विघटन के अधीन नहीं है। सदस्य छह साल के कार्यकाल के लिए चुने जाते हैं। इसके एक-तिहाई सदस्य हर दूसरे वर्ष की समाप्ति पर सेवानिवृत्त होते हैं।"
+      }
+    },
+    {
+      "q": {
+        "en": "Who has the final power to decide whether a bill is a Money Bill or not?",
+        "hi": "यह तय करने की अंतिम शक्ति किसके पास है कि कोई विधेयक धन विधेयक है या नहीं?"
+      },
+      "opts": [
+        "The President of India. / भारत के राष्ट्रपति।",
+        "The Chairman of the Rajya Sabha. / राज्य सभा के सभापति।",
+        "The Supreme Court of India. / भारत का सर्वोच्च न्यायालय।",
+        "The Speaker of the Lok Sabha. / लोकसभा के अध्यक्ष।"
+      ],
+      "correct": 3,
+      "explanation": {
+        "en": "Article 110(3) of the Constitution states that if any question arises whether a Bill is a Money Bill or not, the decision of the Speaker of the Lok Sabha shall be final.",
+        "hi": "संविधान के अनुच्छेद 110(3) में कहा गया है कि यदि कोई प्रश्न उठता है कि कोई विधेयक धन विधेयक है या नहीं, तो लोकसभा के अध्यक्ष का निर्णय अंतिम होगा।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is 'Question Hour' in the context of parliamentary proceedings?",
+        "hi": "संसदीय कार्यवाही के संदर्भ में 'प्रश्नकाल' क्या है?"
+      },
+      "opts": [
+        "A period where members of parliament debate on a specific bill before voting. / एक अवधि जहां संसद सदस्य मतदान से पहले एक विशिष्ट विधेयक पर बहस करते हैं।",
+        "The first hour of a sitting of the Lok Sabha, which is devoted to asking questions to ministers about their ministries' activities. / लोकसभा की बैठक का पहला घंटा, जो मंत्रियों से उनके मंत्रालयों की गतिविधियों के बारे में प्रश्न पूछने के लिए समर्पित है।",
+        "The time allocated for the Prime Minister to address the nation on important issues. / प्रधान मंत्री को महत्वपूर्ण मुद्दों पर राष्ट्र को संबोधित करने के लिए आवंटित समय।",
+        "A special session convened by the President to question the government's policies. / सरकार की नीतियों पर सवाल उठाने के लिए राष्ट्रपति द्वारा बुलाया गया एक विशेष सत्र।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The first hour of every parliamentary sitting is slotted for what is known as the 'Question Hour'. During this time, the members ask questions and the ministers normally give answers. It is a crucial tool for holding the executive accountable.",
+        "hi": "प्रत्येक संसदीय बैठक का पहला घंटा 'प्रश्नकाल' के रूप में जाना जाता है। इस दौरान, सदस्य प्रश्न पूछते हैं और मंत्री सामान्य रूप से उत्तर देते हैं। यह कार्यपालिका को जवाबदेह ठहराने के लिए एक महत्वपूर्ण उपकरण है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The members of the Lok Sabha are elected through which system of representation?",
+        "hi": "लोकसभा के सदस्य किस प्रतिनिधित्व प्रणाली के माध्यम से चुने जाते हैं?"
+      },
+      "opts": [
+        "Proportional Representation by means of a single transferable vote. / एकल संक्रमणीय मत के माध्यम से आनुपातिक प्रतिनिधित्व।",
+        "Direct election on the basis of universal adult suffrage (First Past the Post system). / सार्वभौमिक वयस्क मताधिकार (फर्स्ट पास्ट द पोस्ट सिस्टम) के आधार पर प्रत्यक्ष चुनाव।",
+        "Indirect election by the members of the State Legislative Assemblies. / राज्य विधान सभाओं के सदस्यों द्वारा अप्रत्यक्ष चुनाव।",
+        "Nomination by the President of India based on the recommendation of the Prime Minister. / प्रधान मंत्री की सिफारिश पर भारत के राष्ट्रपति द्वारा नामांकन।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Members of the Lok Sabha are chosen by direct election from territorial constituencies in the states. The election is based on universal adult suffrage, where every citizen over 18 years of age is eligible to vote, using the First Past the Post system.",
+        "hi": "लोकसभा के सदस्य राज्यों में क्षेत्रीय निर्वाचन क्षेत्रों से प्रत्यक्ष चुनाव द्वारा चुने जाते हैं। चुनाव सार्वभौमिक वयस्क मताधिकार पर आधारित होता है, जहां 18 वर्ष से अधिक आयु का प्रत्येक नागरिक फर्स्ट पास्ट द पोस्ट प्रणाली का उपयोग करके मतदान करने के लिए पात्र है।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the minimum age required to become a member of the Lok Sabha and the Rajya Sabha, respectively?",
+        "hi": "क्रमशः लोकसभा और राज्य सभा का सदस्य बनने के लिए आवश्यक न्यूनतम आयु क्या है?"
+      },
+      "opts": [
+        "21 years for Lok Sabha and 25 years for Rajya Sabha. / लोकसभा के लिए 21 वर्ष और राज्य सभा के लिए 25 वर्ष।",
+        "25 years for Lok Sabha and 30 years for Rajya Sabha. / लोकसभा के लिए 25 वर्ष और राज्य सभा के लिए 30 वर्ष।",
+        "30 years for Lok Sabha and 35 years for Rajya Sabha. / लोकसभा के लिए 30 वर्ष और राज्य सभा के लिए 35 वर्ष।",
+        "18 years for Lok Sabha and 21 years for Rajya Sabha. / लोकसभा के लिए 18 वर्ष और राज्य सभा के लिए 21 वर्ष।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "According to Article 84 of the Constitution, the minimum age for a person to be a member of the Lok Sabha is 25 years, and for the Rajya Sabha, it is 30 years.",
+        "hi": "संविधान के अनुच्छेद 84 के अनुसार, किसी व्यक्ति के लोकसभा का सदस्य होने के लिए न्यूनतम आयु 25 वर्ष और राज्य सभा के लिए 30 वर्ष है।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which of the following parliamentary committees is responsible for examining the reports of the Comptroller and Auditor General (CAG) of India?",
+        "hi": "निम्नलिखित में से कौन सी संसदीय समिति भारत के नियंत्रक और महालेखा परीक्षक (CAG) की रिपोर्टों की जांच के लिए जिम्मेदार है?"
+      },
+      "opts": [
+        "The Estimates Committee, which examines the estimates included in the budget. / प्राक्कलन समिति, जो बजट में शामिल अनुमानों की जांच करती है।",
+        "The Committee on Public Undertakings, which examines the reports and accounts of public sector undertakings. / सार्वजनिक उपक्रमों संबंधी समिति, जो सार्वजनिक क्षेत्र के उपक्रमों की रिपोर्ट और खातों की जांच करती है।",
+        "The Public Accounts Committee (PAC), which scrutinizes the appropriation accounts and the finance accounts of the Union Government and the CAG report. / लोक लेखा समिति (PAC), जो संघ सरकार के विनियोग खातों और वित्त खातों और कैग रिपोर्ट की जांच करती है।",
+        "The Business Advisory Committee, which regulates the programme and time-table of the House. / कार्य मंत्रणा समिति, जो सदन के कार्यक्रम और समय-सारणी को नियंत्रित करती है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "The Public Accounts Committee (PAC) is the primary committee responsible for auditing the revenue and the expenditure of the Government of India. Its main function is to examine the audit report of the Comptroller and Auditor General (CAG).",
+        "hi": "लोक लेखा समिति (PAC) भारत सरकार के राजस्व और व्यय के लेखा-परीक्षा के लिए जिम्मेदार प्राथमिक समिति है। इसका मुख्य कार्य नियंत्रक और महालेखा परीक्षक (कैग) की लेखा-परीक्षा रिपोर्ट की जांच करना है।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the quorum required to constitute a sitting of either House of Parliament?",
+        "hi": "संसद के किसी भी सदन की बैठक के गठन के लिए आवश्यक गणपूर्ति (कोरम) क्या है?"
+      },
+      "opts": [
+        "One-fourth of the total number of members of the House. / सदन के सदस्यों की कुल संख्या का एक-चौथाई।",
+        "One-tenth of the total number of members of the House. / सदन के सदस्यों की कुल संख्या का दसवां हिस्सा।",
+        "One-third of the total number of members of the House. / सदन के सदस्यों की कुल संख्या का एक-तिहाई।",
+        "A minimum of 100 members for Lok Sabha and 50 members for Rajya Sabha. / लोकसभा के लिए न्यूनतम 100 सदस्य और राज्य सभा के लिए 50 सदस्य।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Article 100(3) of the Constitution states that the quorum to constitute a meeting of either House of Parliament shall be one-tenth of the total number of members of the House. The Speaker can adjourn the House or suspend the meeting until there is a quorum.",
+        "hi": "संविधान के अनुच्छेद 100(3) में कहा गया है कि संसद के किसी भी सदन की बैठक के गठन के लिए गणपूर्ति सदन के सदस्यों की कुल संख्या का दसवां हिस्सा होगी। अध्यक्ष गणपूर्ति होने तक सदन को स्थगित या बैठक को निलंबित कर सकता है।"
+      }
+    }
+  ]
+}

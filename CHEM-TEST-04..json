@@ -1,0 +1,71 @@
+{
+  "testId": "CHEM-TEST-04",
+  "subjectId": "chemistry",
+  "topic": "Acids, Bases, and Salts",
+  "subtopic": "pH Scale and Properties",
+  "testNo": "04",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": { "en": "A solution with a pH of 7 is considered:", "hi": "7 के pH मान वाले विलयन को माना जाता है:" },
+      "opts": ["Acidic / अम्लीय", "Basic / क्षारीय", "Neutral / उदासीन", "Salty / लवणीय"],
+      "correct": 2,
+      "explanation": { "en": "A pH of 7 is neutral. A pH less than 7 is acidic, and a pH greater than 7 is basic.", "hi": "7 का pH उदासीन होता है। 7 से कम pH अम्लीय होता है, और 7 से अधिक pH क्षारीय होता है।" }
+    },
+    {
+      "q": { "en": "Acids turn blue litmus paper to what color?", "hi": "अम्ल नीले लिटमस पेपर को किस रंग में बदल देते हैं?" },
+      "opts": ["Blue / नीला", "Red / लाल", "Green / हरा", "Yellow / पीला"],
+      "correct": 1,
+      "explanation": { "en": "Acids turn blue litmus paper red, while bases turn red litmus paper blue.", "hi": "अम्ल नीले लिटमस पेपर को लाल कर देते हैं, जबकि क्षार लाल लिटमस पेपर को नीला कर देते हैं।" }
+    },
+    {
+      "q": { "en": "Which of the following is a strong acid?", "hi": "निम्नलिखित में से कौन एक प्रबल अम्ल है?" },
+      "opts": ["Vinegar (Acetic Acid) / सिरका (एसिटिक अम्ल)", "Lemon Juice (Citric Acid) / नींबू का रस (साइट्रिक अम्ल)", "Hydrochloric Acid ($$HCl$$) / हाइड्रोक्लोरिक अम्ल ($$HCl$$)", "Water ($$H_2O$$) / जल ($$H_2O$$)"],
+      "correct": 2,
+      "explanation": { "en": "Hydrochloric acid ($$HCl$$) is a strong acid because it completely ionizes in water.", "hi": "हाइड्रोक्लोरिक अम्ल ($$HCl$$) एक प्रबल अम्ल है क्योंकि यह पानी में पूरी तरह से आयनित हो जाता है।" }
+    },
+    {
+      "q": { "en": "What do acids release when dissolved in water?", "hi": "अम्ल पानी में घुलने पर क्या छोड़ते हैं?" },
+      "opts": ["Hydroxide ions ($$OH^-$$) / हाइड्रॉक्साइड आयन ($$OH^-$$)", "Hydrogen ions ($$H^+$$) / हाइड्रोजन आयन ($$H^+$$)", "Oxygen atoms ($$O$$) / ऑक्सीजन परमाणु ($$O$$)", "Sodium ions ($$Na^+$$) / सोडियम आयन ($$Na^+$$)"],
+      "correct": 1,
+      "explanation": { "en": "According to the Arrhenius definition, an acid is a substance that increases the concentration of hydrogen ions ($$H^+$$) when dissolved in water.", "hi": "आरहेनियस परिभाषा के अनुसार, एक अम्ल एक ऐसा पदार्थ है जो पानी में घुलने पर हाइड्रोजन आयनों ($$H^+$$) की सांद्रता को बढ़ाता है।" }
+    },
+    {
+      "q": { "en": "The reaction between an acid and a base is called:", "hi": "एक अम्ल और एक क्षार के बीच की अभिक्रिया कहलाती है:" },
+      "opts": ["Oxidation / ऑक्सीकरण", "Reduction / अपचयन", "Neutralization / उदासीनीकरण", "Combustion / दहन"],
+      "correct": 2,
+      "explanation": { "en": "A neutralization reaction is when an acid and a base react to form water and a salt.", "hi": "उदासीनीकरण अभिक्रिया तब होती है जब एक अम्ल और एक क्षार अभिक्रिया करके जल और एक लवण बनाते हैं।" }
+    },
+    {
+      "q": { "en": "Which substance is a common household base?", "hi": "कौन सा पदार्थ एक सामान्य घरेलू क्षार है?" },
+      "opts": ["Vinegar / सिरका", "Baking Soda / बेकिंग सोडा", "Salt / नमक", "Sugar / चीनी"],
+      "correct": 1,
+      "explanation": { "en": "Baking soda (Sodium Bicarbonate, $$NaHCO_3$$) is a weak base commonly found in kitchens.", "hi": "बेकिंग सोडा (सोडियम बाइकार्बोनेट, $$NaHCO_3$$) एक दुर्बल क्षार है जो आमतौर पर रसोई में पाया जाता है।" }
+    },
+    {
+      "q": { "en": "A solution with a pH of 12 is:", "hi": "12 के pH वाला विलयन है:" },
+      "opts": ["Strongly acidic / प्रबल अम्लीय", "Weakly acidic / दुर्बल अम्लीय", "Weakly basic / दुर्बल क्षारीय", "Strongly basic / प्रबल क्षारीय"],
+      "correct": 3,
+      "explanation": { "en": "The pH scale is logarithmic. A pH of 12 is far from neutral (7) on the basic side, indicating a strong base.", "hi": "pH पैमाना लघुगणकीय है। 12 का pH क्षारीय पक्ष पर उदासीन (7) से बहुत दूर है, जो एक प्रबल क्षार को इंगित करता है।" }
+    },
+    {
+      "q": { "en": "Bases generally taste:", "hi": "क्षार का स्वाद सामान्यतः होता है:" },
+      "opts": ["Sour / खट्टा", "Sweet / मीठा", "Salty / नमकीन", "Bitter / कड़वा"],
+      "correct": 3,
+      "explanation": { "en": "Bases have a characteristic bitter taste and feel slippery. (Warning: Never taste chemicals).", "hi": "क्षार का एक विशेष कड़वा स्वाद होता है और वे चिकने महसूस होते हैं। (चेतावनी: कभी भी रसायनों का स्वाद न चखें)।" }
+    },
+    {
+      "q": { "en": "What does the 'p' in pH stand for?", "hi": "pH में 'p' का क्या अर्थ है?" },
+      "opts": ["Pressure / दाब", "Potential / विभव", "Power / शक्ति", "Parts / भाग"],
+      "correct": 1,
+      "explanation": { "en": "The 'p' in pH stands for 'potential of Hydrogen' or 'power of Hydrogen', referring to the concentration of hydrogen ions.", "hi": "pH में 'p' का अर्थ 'हाइड्रोजन की क्षमता' या 'हाइड्रोजन की शक्ति' है, जो हाइड्रोजन आयनों की सांद्रता को संदर्भित करता है।" }
+    },
+    {
+      "q": { "en": "What are the products of the reaction between $$HCl$$ and $$NaOH$$?", "hi": "$$HCl$$ और $$NaOH$$ के बीच अभिक्रिया के उत्पाद क्या हैं?" },
+      "opts": ["$$NaCl$$ and $$H_2O$$", "$$NaH$$ and $$ClOH$$", "$$NaOCl$$ and $$H_2$$", "$$No reaction / कोई अभिक्रिया नहीं$$"],
+      "correct": 0,
+      "explanation": { "en": "This is a classic neutralization reaction. The acid ($$HCl$$) and base ($$NaOH$$) react to form a salt ($$NaCl$$) and water ($$H_2O$$).", "hi": "यह एक क्लासिक उदासीनीकरण अभिक्रिया है। अम्ल ($$HCl$$) और क्षार ($$NaOH$$) अभिक्रिया करके एक लवण ($$NaCl$$) और जल ($$H_2O$$) बनाते हैं।" }
+    }
+  ]
+}

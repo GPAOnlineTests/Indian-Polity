@@ -1,0 +1,86 @@
+{
+  "testId": "CHEM-TEST-05",
+  "subjectId": "chemistry",
+  "topic": "The Periodic Table",
+  "subtopic": "Elements and Trends",
+  "testNo": "05",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": { "en": "What is the chemical symbol for the element Gold?", "hi": "तत्व सोने का रासायनिक प्रतीक क्या है?" },
+      "opts": ["Go", "Gd", "Au", "Ag"],
+      "correct": 2,
+      "explanation": { "en": "The symbol for Gold is Au, which comes from its Latin name, 'aurum'.", "hi": "सोने का प्रतीक Au है, जो इसके लैटिन नाम 'aurum' से आया है।" }
+    },
+    {
+      "q": { "en": "Elements in the same vertical column (group) of the periodic table have similar:", "hi": "आवर्त सारणी के एक ही ऊर्ध्वाधर स्तंभ (समूह) में तत्वों में समान होते हैं:" },
+      "opts": [
+        "Atomic masses / परमाणु द्रव्यमान", 
+        "Chemical properties / रासायनिक गुण", 
+        "Number of protons / प्रोटॉनों की संख्या", 
+        "Atomic radii / परमाणु त्रिज्या"
+      ],
+      "correct": 1,
+      "explanation": { "en": "Elements in the same group have the same number of valence electrons, which gives them similar chemical properties.", "hi": "एक ही समूह के तत्वों में संयोजी इलेक्ट्रॉनों की संख्या समान होती है, जो उन्हें समान रासायनिक गुण प्रदान करती है।" }
+    },
+    {
+      "q": { "en": "What are the elements in Group 18 called?", "hi": "समूह 18 के तत्वों को क्या कहा जाता है?" },
+      "opts": ["Alkali Metals / क्षार धातुएँ", "Halogens / हैलोजन", "Noble Gases / उत्कृष्ट गैसें", "Alkaline Earth Metals / क्षारीय मृदा धातुएँ"],
+      "correct": 2,
+      "explanation": { "en": "Group 18 elements are the noble gases. They are very unreactive because they have a full outer shell of electrons.", "hi": "समूह 18 के तत्व उत्कृष्ट गैसें हैं। वे बहुत अक्रियाशील होती हैं क्योंकि उनके पास इलेक्ट्रॉनों का एक पूर्ण बाहरी कोश होता है।" }
+    },
+    {
+      "q": { "en": "What does the atomic number of an element represent?", "hi": "एक तत्व की परमाणु संख्या क्या दर्शाती है?" },
+      "opts": [
+        "Number of neutrons / न्यूट्रॉनों की संख्या", 
+        "Sum of protons and neutrons / प्रोटॉन और न्यूट्रॉन का योग", 
+        "Number of protons / प्रोटॉनों की संख्या", 
+        "Number of valence electrons / संयोजी इलेक्ट्रॉनों की संख्या"
+      ],
+      "correct": 2,
+      "explanation": { "en": "The atomic number (Z) of an element is the number of protons in the nucleus of an atom of that element.", "hi": "एक तत्व की परमाणु संख्या (Z) उस तत्व के एक परमाणु के नाभिक में प्रोटॉनों की संख्या है।" }
+    },
+    {
+      "q": { "en": "Which of the following elements is a halogen?", "hi": "निम्नलिखित में से कौन सा तत्व एक हैलोजन है?" },
+      "opts": ["Sodium (Na) / सोडियम (Na)", "Calcium (Ca) / कैल्शियम (Ca)", "Chlorine (Cl) / क्लोरीन (Cl)", "Argon (Ar) / आर्गन (Ar)"],
+      "correct": 2,
+      "explanation": { "en": "The halogens are in Group 17 of the periodic table. Chlorine (Cl) is a member of this group.", "hi": "हैलोजन आवर्त सारणी के समूह 17 में हैं। क्लोरीन (Cl) इस समूह का एक सदस्य है।" }
+    },
+    {
+      "q": { "en": "Where are the nonmetals generally located on the periodic table?", "hi": "आवर्त सारणी में अधातुएँ सामान्यतः कहाँ स्थित होती हैं?" },
+      "opts": [
+        "Left side / बाईं ओर", 
+        "Right side / दाईं ओर", 
+        "Middle (transition metals) / मध्य (संक्रमण धातुएँ)", 
+        "Bottom (lanthanides) / नीचे (लैंथेनाइड्स)"
+      ],
+      "correct": 1,
+      "explanation": { "en": "Nonmetals are typically found on the upper right side of the periodic table (with the exception of hydrogen).", "hi": "अधातुएँ आमतौर पर आवर्त सारणी के ऊपरी दाईं ओर पाई जाती हैं (हाइड्रोजन को छोड़कर)।" }
+    },
+    {
+      "q": { "en": "What are the elements in Group 1 of the periodic table called?", "hi": "आवर्त सारणी के समूह 1 के तत्वों को क्या कहा जाता है?" },
+      "opts": ["Noble Gases / उत्कृष्ट गैसें", "Halogens / हैलोजन", "Transition Metals / संक्रमण धातुएँ", "Alkali Metals / क्षार धातुएँ"],
+      "correct": 3,
+      "explanation": { "en": "Group 1 elements (excluding hydrogen) are known as the alkali metals. They are highly reactive.", "hi": "समूह 1 के तत्व (हाइड्रोजन को छोड़कर) क्षार धातुओं के रूप में जाने जाते हैं। वे अत्यधिक अभिक्रियाशील होते हैं।" }
+    },
+    {
+      "q": { "en": "Who is generally credited with creating the first modern periodic table?", "hi": "पहली आधुनिक आवर्त सारणी बनाने का श्रेय सामान्यतः किसे दिया जाता है?" },
+      "opts": ["Isaac Newton / आइज़ैक न्यूटन", "Albert Einstein / अल्बर्ट आइन्स्टीन", "Dmitri Mendeleev / दिमित्री मेंडेलीव", "Marie Curie / मैरी क्यूरी"],
+      "correct": 2,
+      "explanation": { "en": "Dmitri Mendeleev, a Russian chemist, published the first recognizable periodic table in 1869.", "hi": "एक रूसी रसायनज्ञ दिमित्री मेंडेलीव ने 1869 में पहली पहचानने योग्य आवर्त सारणी प्रकाशित की।" }
+    },
+    {
+      "q": { "en": "What is the atomic number of Carbon (C)?", "hi": "कार्बन (C) की परमाणु संख्या क्या है?" },
+      "opts": ["6", "12", "14", "4"],
+      "correct": 0,
+      "explanation": { "en": "The atomic number of Carbon is 6, meaning it has 6 protons in its nucleus.", "hi": "कार्बन की परमाणु संख्या 6 है, जिसका अर्थ है कि इसके नाभिक में 6 प्रोटॉन हैं।" }
+    },
+    {
+      "q": { "en": "The horizontal rows of the periodic table are called:", "hi": "आवर्त सारणी की क्षैतिज पंक्तियों को कहा जाता है:" },
+      "opts": ["Groups / समूह", "Families / परिवार", "Periods / आवर्त", "Blocks / ब्लॉक"],
+      "correct": 2,
+      "explanation": { "en": "The horizontal rows are called periods, while the vertical columns are called groups.", "hi": "क्षैतिज पंक्तियों को आवर्त कहा जाता है, जबकि ऊर्ध्वाधर स्तंभों को समूह कहा जाता है।" }
+    }
+  ]
+}

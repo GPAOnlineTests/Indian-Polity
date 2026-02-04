@@ -1,0 +1,181 @@
+{
+  "testId": "POLITY-TEST-02",
+  "subjectId": "indian_polity",
+  "topic": "Rights of Citizens",
+  "subtopic": "Fundamental Rights (Articles 12-35)",
+  "testNo": "02",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": {
+        "en": "Which writ is issued by a court to an authority directing it to perform a public duty it has failed to perform?",
+        "hi": "एक अदालत द्वारा किसी प्राधिकारी को एक सार्वजनिक कर्तव्य का पालन करने का निर्देश देने के लिए कौन सी रिट जारी की जाती है जिसे वह निभाने में विफल रहा है?"
+      },
+      "opts": [
+        "Habeas Corpus, which is issued to produce a person who has been detained, whether in prison or in private custody, before a court. / बंदी प्रत्यक्षीकरण (Habeas Corpus), जो किसी ऐसे व्यक्ति को पेश करने के लिए जारी की जाती है जिसे हिरासत में लिया गया हो, चाहे वह जेल में हो या निजी हिरासत में, अदालत के समक्ष।",
+        "Mandamus, which is a judicial command to any public authority to perform its public duty. / परमादेश (Mandamus), जो किसी भी सार्वजनिक प्राधिकरण को अपने सार्वजनिक कर्तव्य का पालन करने के लिए एक न्यायिक आदेश है।",
+        "Certiorari, which is issued by a higher court to a lower court to quash an order already passed by an inferior court. / उत्प्रेषण (Certiorari), जो एक उच्च न्यायालय द्वारा एक निचली अदालत को एक अवर अदालत द्वारा पहले ही पारित एक आदेश को रद्द करने के लिए जारी किया जाता है।",
+        "Quo Warranto, which is issued to inquire into the legality of a claim of a person to a public office. / अधिकार पृच्छा (Quo Warranto), जो किसी व्यक्ति के सार्वजनिक पद पर दावे की वैधता की जांच करने के लिए जारी की जाती है।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The writ of Mandamus (literally meaning 'we command') is issued by a higher court to compel a lower court or a government officer to perform mandatory or purely ministerial duties correctly.",
+        "hi": "परमादेश रिट (जिसका शाब्दिक अर्थ है 'हम आदेश देते हैं') एक उच्च न्यायालय द्वारा निचली अदालत या किसी सरकारी अधिकारी को अनिवार्य या विशुद्ध रूप से मंत्रालयी कर्तव्यों का सही ढंग से पालन करने के लिए मजबूर करने हेतु जारी की जाती है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The 'Right to Property' was removed from the list of Fundamental Rights and made a legal right under which article?",
+        "hi": "'संपत्ति का अधिकार' को मौलिक अधिकारों की सूची से हटाकर किस अनुच्छेद के तहत एक कानूनी अधिकार बना दिया गया?"
+      },
+      "opts": [
+        "Article 300-A, through the 44th Amendment Act of 1978, making it a constitutional/legal right but not a fundamental right. / अनुच्छेद 300-A, 1978 के 44वें संशोधन अधिनियम के माध्यम से, इसे एक संवैधानिक/कानूनी अधिकार बनाया गया, लेकिन मौलिक अधिकार नहीं।",
+        "Article 32, which itself is a fundamental right providing for constitutional remedies for violation of other fundamental rights. / अनुच्छेद 32, जो स्वयं एक मौलिक अधिकार है और अन्य मौलिक अधिकारों के उल्लंघन के लिए संवैधानिक उपचार प्रदान करता है।",
+        "Article 51-A, which lists the Fundamental Duties of the citizens of India. / अनुच्छेद 51-A, जो भारत के नागरिकों के मौलिक कर्तव्यों को सूचीबद्ध करता है।",
+        "Article 19(1)(f), where it originally existed before being repealed by the amendment. / अनुच्छेद 19(1)(f), जहां यह संशोधन द्वारा निरस्त किए जाने से पहले मूल रूप से मौजूद था।"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The 44th Amendment Act of 1978 removed the Right to Property from the list of Fundamental Rights and placed it under Article 300-A. It is now a legal right, which means it is protected by ordinary law, not the Constitution's fundamental rights provisions.",
+        "hi": "1978 के 44वें संशोधन अधिनियम ने संपत्ति के अधिकार को मौलिक अधिकारों की सूची से हटा दिया और इसे अनुच्छेद 300-A के तहत रखा। यह अब एक कानूनी अधिकार है, जिसका अर्थ है कि यह सामान्य कानून द्वारा संरक्षित है, न कि संविधान के मौलिक अधिकार प्रावधानों द्वारा।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Fundamental Right is known as the 'heart and soul' of the Indian Constitution according to Dr. B.R. Ambedkar?",
+        "hi": "डॉ. बी.आर. अम्बेडकर के अनुसार किस मौलिक अधिकार को भारतीय संविधान का 'हृदय और आत्मा' कहा जाता है?"
+      },
+      "opts": [
+        "Right to Equality (Article 14-18), which guarantees equality before the law and prohibits discrimination. / समानता का अधिकार (अनुच्छेद 14-18), जो कानून के समक्ष समानता की गारंटी देता है और भेदभाव को प्रतिबंधित करता है।",
+        "Right to Freedom (Article 19), which guarantees six fundamental freedoms to citizens. / स्वतंत्रता का अधिकार (अनुच्छेद 19), जो नागरिकों को छह मौलिक स्वतंत्रता की गारंटी देता है।",
+        "Right to Constitutional Remedies (Article 32), which empowers citizens to move the Supreme Court for the enforcement of their fundamental rights. / संवैधानिक उपचारों का अधिकार (अनुच्छेद 32), जो नागरिकों को अपने मौलिक अधिकारों के प्रवर्तन के लिए सर्वोच्च न्यायालय जाने का अधिकार देता है।",
+        "Right to Freedom of Religion (Article 25-28), which provides for freedom of conscience and free profession, practice, and propagation of religion. / धर्म की स्वतंत्रता का अधिकार (अनुच्छेद 25-28), जो अंतःकरण की स्वतंत्रता और धर्म के अबाध रूप से मानने, आचरण करने और प्रचार करने की स्वतंत्रता प्रदान करता है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Dr. Ambedkar called Article 32 the 'heart and soul' of the Constitution because it is the very right that makes all other rights effective. Without it, the other rights would be meaningless as there would be no mechanism to enforce them.",
+        "hi": "डॉ. अम्बेडकर ने अनुच्छेद 32 को संविधान का 'हृदय और आत्मा' कहा क्योंकि यही वह अधिकार है जो अन्य सभी अधिकारों को प्रभावी बनाता है। इसके बिना, अन्य अधिकार अर्थहीन होंगे क्योंकि उन्हें लागू करने के लिए कोई तंत्र नहीं होगा।"
+      }
+    },
+    {
+      "q": {
+        "en": "The prohibition of 'untouchability' is detailed in which article of the Constitution?",
+        "hi": "संविधान के किस अनुच्छेद में 'अस्पृश्यता' के निषेध का विवरण दिया गया है?"
+      },
+      "opts": [
+        "Article 16, which provides for equality of opportunity in matters of public employment. / अनुच्छेद 16, जो सार्वजनिक रोजगार के मामलों में अवसर की समानता प्रदान करता है।",
+        "Article 17, which abolishes Untouchability and forbids its practice in any form. / अनुच्छेद 17, जो अस्पृश्यता को समाप्त करता है और किसी भी रूप में इसके आचरण को प्रतिबंधित करता है।",
+        "Article 18, which abolishes all titles except military and academic ones. / अनुच्छेद 18, जो सैन्य और शैक्षणिक उपाधियों को छोड़कर सभी उपाधियों को समाप्त करता है।",
+        "Article 15, which prohibits discrimination on grounds of religion, race, caste, sex or place of birth. / अनुच्छेद 15, जो धर्म, मूलवंश, जाति, लिंग या जन्म स्थान के आधार पर भेदभाव को प्रतिबंधित करता है।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Article 17 of the Indian Constitution explicitly abolishes the practice of untouchability and makes its enforcement a punishable offense in accordance with the law.",
+        "hi": "भारतीय संविधान का अनुच्छेद 17 स्पष्ट रूप से अस्पृश्यता की प्रथा को समाप्त करता है और इसके प्रवर्तन को कानून के अनुसार दंडनीय अपराध बनाता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "Under the Right to Freedom of Religion, what are the restrictions imposed by the state?",
+        "hi": "धर्म की स्वतंत्रता के अधिकार के तहत, राज्य द्वारा क्या प्रतिबंध लगाए गए हैं?"
+      },
+      "opts": [
+        "There are no restrictions; it is an absolute right for all citizens. / कोई प्रतिबंध नहीं हैं; यह सभी नागरिकों के लिए एक पूर्ण अधिकार है।",
+        "Restrictions can only be imposed in the interest of the sovereignty and integrity of India. / प्रतिबंध केवल भारत की संप्रभुता और अखंडता के हित में लगाए जा सकते हैं।",
+        "The state can impose restrictions on the grounds of public order, morality, and health. / राज्य सार्वजनिक व्यवस्था, नैतिकता और स्वास्थ्य के आधार पर प्रतिबंध लगा सकता है।",
+        "Restrictions can be imposed if a religious practice is deemed too ancient or not modern enough. / यदि किसी धार्मिक प्रथा को बहुत प्राचीन या पर्याप्त रूप से आधुनिक नहीं माना जाता है तो प्रतिबंध लगाए जा सकते हैं।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Article 25 grants the freedom of religion, but it is subject to reasonable restrictions by the State on the grounds of public order, morality, health, and other provisions relating to fundamental rights.",
+        "hi": "अनुच्छेद 25 धर्म की स्वतंत्रता प्रदान करता है, लेकिन यह सार्वजनिक व्यवस्था, नैतिकता, स्वास्थ्य और मौलिक अधिकारों से संबंधित अन्य प्रावधानों के आधार पर राज्य द्वारा उचित प्रतिबंधों के अधीन है।"
+      }
+    },
+    {
+      "q": {
+        "en": "Which Fundamental Right protects the interests of minorities by allowing them to establish and administer educational institutions of their choice?",
+        "hi": "कौन सा मौलिक अधिकार अल्पसंख्यकों को अपनी पसंद के शिक्षण संस्थानों की स्थापना और प्रशासन करने की अनुमति देकर उनके हितों की रक्षा करता है?"
+      },
+      "opts": [
+        "Right to Equality, as it ensures non-discrimination in all matters. / समानता का अधिकार, क्योंकि यह सभी मामलों में गैर-भेदभाव सुनिश्चित करता है।",
+        "Right against Exploitation, which prohibits forced labor and human trafficking. / शोषण के विरुद्ध अधिकार, जो बलात् श्रम और मानव तस्करी को प्रतिबंधित करता है।",
+        "Cultural and Educational Rights (Article 29 & 30), which are specifically designed to protect minority interests. / सांस्कृतिक और शैक्षिक अधिकार (अनुच्छेद 29 और 30), जो विशेष रूप से अल्पसंख्यक हितों की रक्षा के लिए बनाए गए हैं।",
+        "Right to Freedom of Religion, which allows propagation of one's own religion. / धर्म की स्वतंत्रता का अधिकार, जो अपने धर्म का प्रचार करने की अनुमति देता है।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "Article 30 of the Constitution grants all minorities, whether based on religion or language, the right to establish and administer educational institutions of their choice.",
+        "hi": "संविधान का अनुच्छेद 30 सभी अल्पसंख्यकों को, चाहे वे धर्म पर आधारित हों या भाषा पर, अपनी पसंद के शिक्षण संस्थानों की स्थापना और प्रशासन का अधिकार प्रदान करता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The concept of 'Equality before Law' in Article 14 is borrowed from which country's constitution?",
+        "hi": "अनुच्छेद 14 में 'कानून के समक्ष समानता' की अवधारणा किस देश के संविधान से ली गई है?"
+      },
+      "opts": [
+        "The Constitution of the USA, which contains the 'Equal Protection of Laws' clause. / संयुक्त राज्य अमेरिका का संविधान, जिसमें 'कानूनों का समान संरक्षण' खंड शामिल है।",
+        "The Constitution of Britain, which is based on the concept of the 'Rule of Law'. / ब्रिटेन का संविधान, जो 'कानून के शासन' की अवधारणा पर आधारित है।",
+        "The Constitution of Ireland, from which the Directive Principles of State Policy were borrowed. / आयरलैंड का संविधान, जिससे राज्य के नीति निदेशक सिद्धांत उधार लिए गए थे।",
+        "The Constitution of Canada, which provides for a federal system with a strong central government. / कनाडा का संविधान, जो एक मजबूत केंद्र सरकार के साथ एक संघीय प्रणाली प्रदान करता है।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "The concept of 'Equality Before Law' is of British origin, forming a key part of A.V. Dicey's concept of the Rule of Law. The concept of 'Equal Protection of Laws', also in Article 14, is taken from the American Constitution.",
+        "hi": "'कानून के समक्ष समानता' की अवधारणा ब्रिटिश मूल की है, जो ए.वी. डाइसी की कानून के शासन की अवधारणा का एक प्रमुख हिस्सा है। अनुच्छेद 14 में 'कानूनों का समान संरक्षण' की अवधारणा अमेरिकी संविधान से ली गई है।"
+      }
+    },
+    {
+      "q": {
+        "en": "Can Fundamental Rights be suspended? If so, under what circumstances?",
+        "hi": "क्या मौलिक अधिकारों को निलंबित किया जा सकता है? यदि हाँ, तो किन परिस्थितियों में?"
+      },
+      "opts": [
+        "No, Fundamental Rights are absolute and can never be suspended under any circumstances. / नहीं, मौलिक अधिकार पूर्ण हैं और किसी भी परिस्थिति में कभी भी निलंबित नहीं किए जा सकते हैं।",
+        "Yes, all Fundamental Rights can be suspended by the Parliament with a simple majority vote. / हाँ, सभी मौलिक अधिकारों को संसद द्वारा साधारण बहुमत के वोट से निलंबित किया जा सकता है।",
+        "Yes, during the operation of a National Emergency, except for the rights guaranteed by Articles 20 and 21. / हाँ, राष्ट्रीय आपातकाल के संचालन के दौरान, अनुच्छेद 20 और 21 द्वारा गारंटीकृत अधिकारों को छोड़कर।",
+        "Yes, but only the Right to Freedom (Article 19) can be suspended, and that too only by a Presidential order. / हाँ, लेकिन केवल स्वतंत्रता का अधिकार (अनुच्छेद 19) ही निलंबित किया जा सकता है, और वह भी केवल राष्ट्रपति के आदेश से।"
+      ],
+      "correct": 2,
+      "explanation": {
+        "en": "During a National Emergency (Article 352), the President can suspend the enforcement of Fundamental Rights. However, the rights to protection in respect of conviction for offenses (Article 20) and the right to life and personal liberty (Article 21) cannot be suspended.",
+        "hi": "राष्ट्रीय आपातकाल (अनुच्छेद 352) के दौरान, राष्ट्रपति मौलिक अधिकारों के प्रवर्तन को निलंबित कर सकते हैं। हालाँकि, अपराधों के लिए दोषसिद्धि के संबंध में संरक्षण के अधिकार (अनुच्छेद 20) और जीवन और व्यक्तिगत स्वतंत्रता के अधिकार (अनुच्छेद 21) को निलंबित नहीं किया जा सकता है।"
+      }
+    },
+    {
+      "q": {
+        "en": "The 'Right to Education' was made a fundamental right under Article 21-A by which constitutional amendment?",
+        "hi": "'शिक्षा का अधिकार' को किस संवैधानिक संशोधन द्वारा अनुच्छेद 21-A के तहत एक मौलिक अधिकार बनाया गया?"
+      },
+      "opts": [
+        "The 86th Amendment Act, 2002, which made free and compulsory education for children between 6 and 14 years a fundamental right. / 86वां संशोधन अधिनियम, 2002, जिसने 6 से 14 वर्ष के बच्चों के लिए मुफ्त और अनिवार्य शिक्षा को एक मौलिक अधिकार बनाया।",
+        "The 91st Amendment Act, 2003, which restricted the size of the Council of Ministers. / 91वां संशोधन अधिनियम, 2003, जिसने मंत्रिपरिषद के आकार को प्रतिबंधित किया।",
+        "The 73rd Amendment Act, 1992, which granted constitutional status to Panchayati Raj institutions. / 73वां संशोधन अधिनियम, 1992, जिसने पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान किया।",
+        "The 61st Amendment Act, 1989, which lowered the voting age from 21 to 18 years. / 61वां संशोधन अधिनियम, 1989, जिसने मतदान की आयु 21 से घटाकर 18 वर्ष कर दी।"
+      ],
+      "correct": 0,
+      "explanation": {
+        "en": "The 86th Amendment Act of 2002 inserted Article 21-A into the Constitution, making the Right to Education a Fundamental Right for children in the age group of 6 to 14 years.",
+        "hi": "2002 के 86वें संशोधन अधिनियम ने संविधान में अनुच्छेद 21-A को शामिल किया, जिससे 6 से 14 वर्ष की आयु के बच्चों के लिए शिक्षा का अधिकार एक मौलिक अधिकार बन गया।"
+      }
+    },
+    {
+      "q": {
+        "en": "What is the primary purpose of the 'Right against Exploitation' (Articles 23-24)?",
+        "hi": "'शोषण के विरुद्ध अधिकार' (अनुच्छेद 23-24) का प्राथमिक उद्देश्य क्या है?"
+      },
+      "opts": [
+        "To ensure equal pay for equal work for both men and women. / पुरुषों और महिलाओं दोनों के लिए समान काम के लिए समान वेतन सुनिश्चित करना।",
+        "To protect individuals from all forms of forced labour, child labour, and human trafficking. / व्यक्तियों को सभी प्रकार के बलात् श्रम, बाल श्रम और मानव तस्करी से बचाना।",
+        "To prevent the state from acquiring private property without adequate compensation. / राज्य को पर्याप्त मुआवजे के बिना निजी संपत्ति का अधिग्रहण करने से रोकना।",
+        "To guarantee fair wages and safe working conditions in all industries. / सभी उद्योगों में उचित मजदूरी और सुरक्षित काम करने की स्थिति की गारंटी देना।"
+      ],
+      "correct": 1,
+      "explanation": {
+        "en": "Articles 23 and 24 constitute the Right against Exploitation. Article 23 prohibits traffic in human beings and other similar forms of forced labour, and Article 24 prohibits the employment of children below the age of 14 years in any factory, mine or other hazardous activities.",
+        "hi": "अनुच्छेद 23 और 24 शोषण के विरुद्ध अधिकार का गठन करते हैं। अनुच्छेद 23 मानव तस्करी और इसी तरह के अन्य बलात् श्रम के रूपों को प्रतिबंधित करता है, और अनुच्छेद 24 14 वर्ष से कम आयु के बच्चों को किसी भी कारखाने, खदान या अन्य खतरनाक गतिविधियों में नियोजित करने पर रोक लगाता है।"
+      }
+    }
+  ]
+}

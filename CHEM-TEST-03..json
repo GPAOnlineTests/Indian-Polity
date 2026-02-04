@@ -1,0 +1,76 @@
+{
+  "testId": "CHEM-TEST-03",
+  "subjectId": "chemistry",
+  "topic": "Chemical Formulas",
+  "subtopic": "Nomenclature and Composition",
+  "testNo": "03",
+  "timer": 60,
+  "allowedRollNumbers": ["1", "12", "123", "1234", "12345"],
+  "questions": [
+    {
+      "q": { "en": "What is the chemical formula for water?", "hi": "पानी का रासायनिक सूत्र क्या है?" },
+      "opts": ["$$HO_2$$", "$$H_2O$$", "$$H_2O_2$$", "$$HO$$"],
+      "correct": 1,
+      "explanation": { "en": "Water consists of two hydrogen atoms bonded to one oxygen atom, giving the formula $$H_2O$$.", "hi": "पानी में दो हाइड्रोजन परमाणु एक ऑक्सीजन परमाणु से बंधे होते हैं, जिससे सूत्र $$H_2O$$ बनता है।" }
+    },
+    {
+      "q": { "en": "What is the chemical name for $$NaCl$$?", "hi": "$$NaCl$$ का रासायनिक नाम क्या है?" },
+      "opts": ["Sodium Chlorine / सोडियम क्लोरीन", "Sodium Chloride / सोडियम क्लोराइड", "Sodium(I) Chloride / सोडियम(I) क्लोराइड", "Natrium Chloride / नेट्रियम क्लोराइड"],
+      "correct": 1,
+      "explanation": { "en": "$$Na$$ is sodium and $$Cl$$ is chlorine. In an ionic compound, the nonmetal's ending is changed to '-ide', making it Sodium Chloride.", "hi": "$$Na$$ सोडियम है और $$Cl$$ क्लोरीन है। एक आयनिक यौगिक में, अधातु का अंत '-ide' में बदल जाता है, जिससे यह सोडियम क्लोराइड बन जाता है।" }
+    },
+    {
+      "q": { "en": "What is the chemical formula for sulfuric acid?", "hi": "सल्फ्यूरिक अम्ल का रासायनिक सूत्र क्या है?" },
+      "opts": ["$$H_2SO_3$$", "$$H_2S$$", "$$HSO_4$$", "$$H_2SO_4$$"],
+      "correct": 3,
+      "explanation": { "en": "Sulfuric acid is a strong acid composed of two hydrogen atoms, one sulfur atom, and four oxygen atoms.", "hi": "सल्फ्यूरिक अम्ल एक प्रबल अम्ल है जो दो हाइड्रोजन परमाणुओं, एक सल्फर परमाणु और चार ऑक्सीजन परमाणुओं से बना है।" }
+    },
+    {
+      "q": { "en": "The chemical formula for methane is:", "hi": "मीथेन का रासायनिक सूत्र है:" },
+      "opts": ["$$C_2H_6$$", "$$CH_3OH$$", "$$CO_2$$", "$$CH_4$$"],
+      "correct": 3,
+      "explanation": { "en": "Methane is the simplest alkane, consisting of one carbon atom and four hydrogen atoms.", "hi": "मीथेन सबसे सरल एल्केन है, जिसमें एक कार्बन परमाणु और चार हाइड्रोजन परमाणु होते हैं।" }
+    },
+    {
+      "q": { "en": "What is the name of the compound $$Fe_2O_3$$?", "hi": "यौगिक $$Fe_2O_3$$ का नाम क्या है?" },
+      "opts": ["Iron Oxide / आयरन ऑक्साइड", "Iron(II) Oxide / आयरन(II) ऑक्साइड", "Iron(III) Oxide / आयरन(III) ऑक्साइड", "Diiron Trioxide / डाइआयरन ट्राइऑक्साइड"],
+      "correct": 2,
+      "explanation": { "en": "Since iron (Fe) is a transition metal, a Roman numeral is used to indicate its charge. In this compound, iron has a +3 charge, so it is named Iron(III) Oxide.", "hi": "चूंकि लोहा (Fe) एक संक्रमण धातु है, इसलिए इसके आवेश को इंगित करने के लिए एक रोमन अंक का उपयोग किया जाता है। इस यौगिक में, लोहे पर +3 आवेश होता है, इसलिए इसका नाम आयरन(III) ऑक्साइड है।" }
+    },
+    {
+      "q": { "en": "What is the formula for the ammonium ion?", "hi": "अमोनियम आयन का सूत्र क्या है?" },
+      "opts": ["$$NH_3$$", "$$NO_3^-$$", "$$NH_4^+$$", "$$N_2H_4$$"],
+      "correct": 2,
+      "explanation": { "en": "The ammonium ion is a polyatomic cation with the formula $$NH_4^+$$.", "hi": "अमोनियम आयन $$NH_4^+$$ सूत्र वाला एक बहुपरमाणुक धनायन है।" }
+    },
+    {
+      "q": { "en": "The correct chemical formula for sodium hydroxide is:", "hi": "सोडियम हाइड्रॉक्साइड का सही रासायनिक सूत्र है:" },
+      "opts": ["$$SOH$$", "$$Na(OH)_2$$", "$$NaH$$", "$$NaOH$$"],
+      "correct": 3,
+      "explanation": { "en": "Sodium ion ($$Na^+$$) combines with hydroxide ion ($$OH^-$$) in a 1:1 ratio to form $$NaOH$$.", "hi": "सोडियम आयन ($$Na^+$$) हाइड्रॉक्साइड आयन ($$OH^-$$) के साथ 1:1 के अनुपात में मिलकर $$NaOH$$ बनाता है।" }
+    },
+    {
+      "q": { "en": "What does the subscript in a chemical formula represent?", "hi": "एक रासायनिक सूत्र में सबस्क्रिप्ट (पादांक) क्या दर्शाता है?" },
+      "opts": [
+        "The charge of the atom / परमाणु का आवेश", 
+        "The number of atoms / परमाणुओं की संख्या", 
+        "The atomic mass / परमाणु द्रव्यमान", 
+        "The number of molecules / अणुओं की संख्या"
+      ],
+      "correct": 1,
+      "explanation": { "en": "A subscript is a number written to the right and slightly below an element's symbol that indicates the number of atoms of that element in a molecule.", "hi": "सबस्क्रिप्ट एक तत्व के प्रतीक के दाईं ओर और थोड़ा नीचे लिखी गई एक संख्या है जो एक अणु में उस तत्व के परमाणुओं की संख्या को इंगित करती है।" }
+    },
+    {
+      "q": { "en": "What is the name of $$CO$$?", "hi": "$$CO$$ का नाम क्या है?" },
+      "opts": ["Carbon Oxide / कार्बन ऑक्साइड", "Carbon Monoxide / कार्बन मोनोऑक्साइड", "Carbon Dioxide / कार्बन डाइऑक्साइड", "Carbide / कार्बाइड"],
+      "correct": 1,
+      "explanation": { "en": "The prefix 'mono-' is used to indicate one atom. Since there is one oxygen atom, it is named Carbon Monoxide.", "hi": "उपसर्ग 'मोनो-' का उपयोग एक परमाणु को इंगित करने के लिए किया जाता है। चूंकि एक ऑक्सीजन परमाणु है, इसलिए इसका नाम कार्बन मोनोऑक्साइड है।" }
+    },
+    {
+      "q": { "en": "The chemical formula for glucose is:", "hi": "ग्लूकोज का रासायनिक सूत्र है:" },
+      "opts": ["$$C_6H_{12}O_6$$", "$$C_{12}H_{22}O_{11}$$", "$$CH_4$$", "$$CO_2$$"],
+      "correct": 0,
+      "explanation": { "en": "Glucose is a simple sugar with the molecular formula $$C_6H_{12}O_6$$.", "hi": "ग्लूकोज एक साधारण शर्करा है जिसका आणविक सूत्र $$C_6H_{12}O_6$$ है।" }
+    }
+  ]
+}
